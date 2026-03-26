@@ -1,0 +1,721 @@
+Skoleår;Fylke;Skolenavn;Fagkode;Fagnavn;Vurderingsform;Antall_elever;Snittkarakter
+2018–19;Oslo;Blindern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;23;4.01
+2018–19;Oslo;Blindern videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;74;3.84
+2018–19;Oslo;Blindern videregående skole;ENG1002;Engelsk (vg1);Standpunkt;44;4.16
+2018–19;Oslo;Blindern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;45;3.51
+2018–19;Oslo;Blindern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;48;3.62
+2018–19;Oslo;Blindern videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;40;3.88
+2018–19;Oslo;Blindern videregående skole;HIS1002;Historie (sf vg3);Standpunkt;69;4.06
+2018–19;Oslo;Blindern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;59;4.31
+2018–19;Oslo;Blindern videregående skole;NAT1002;Naturfag (vg1);Standpunkt;28;3.76
+2018–19;Oslo;Blindern videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;34;4.73
+2018–19;Oslo;Elvebakken videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;55;4.14
+2018–19;Oslo;Elvebakken videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;43;3.85
+2018–19;Oslo;Elvebakken videregående skole;ENG1002;Engelsk (vg1);Standpunkt;73;4.26
+2018–19;Oslo;Elvebakken videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;57;3.62
+2018–19;Oslo;Elvebakken videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;57;3.81
+2018–19;Oslo;Elvebakken videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;56;3.77
+2018–19;Oslo;Elvebakken videregående skole;HIS1002;Historie (sf vg3);Standpunkt;23;4.32
+2018–19;Oslo;Elvebakken videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;57;4.29
+2018–19;Oslo;Elvebakken videregående skole;NAT1002;Naturfag (vg1);Standpunkt;68;3.98
+2018–19;Oslo;Elvebakken videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;46;4.86
+2018–19;Oslo;Fagerborg videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;57;4.11
+2018–19;Oslo;Fagerborg videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;61;3.84
+2018–19;Oslo;Fagerborg videregående skole;ENG1002;Engelsk (vg1);Standpunkt;42;4.17
+2018–19;Oslo;Fagerborg videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;65;3.55
+2018–19;Oslo;Fagerborg videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;35;3.7
+2018–19;Oslo;Fagerborg videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;71;3.73
+2018–19;Oslo;Fagerborg videregående skole;HIS1002;Historie (sf vg3);Standpunkt;73;4.14
+2018–19;Oslo;Fagerborg videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;69;4.34
+2018–19;Oslo;Fagerborg videregående skole;NAT1002;Naturfag (vg1);Standpunkt;40;4.09
+2018–19;Oslo;Fagerborg videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;27;4.75
+2018–19;Oslo;Hartvig Nissen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;20;4.09
+2018–19;Oslo;Hartvig Nissen videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;69;3.91
+2018–19;Oslo;Hartvig Nissen videregående skole;ENG1002;Engelsk (vg1);Standpunkt;16;4.31
+2018–19;Oslo;Hartvig Nissen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;45;3.59
+2018–19;Oslo;Hartvig Nissen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;63;3.74
+2018–19;Oslo;Hartvig Nissen videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;40;3.72
+2018–19;Oslo;Hartvig Nissen videregående skole;HIS1002;Historie (sf vg3);Standpunkt;32;4.07
+2018–19;Oslo;Hartvig Nissen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;47;4.37
+2018–19;Oslo;Hartvig Nissen videregående skole;NAT1002;Naturfag (vg1);Standpunkt;68;3.78
+2018–19;Oslo;Hartvig Nissen videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;73;4.87
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);NOR1211;Norsk hovedmål (sf vg3);Standpunkt;70;4.09
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);NOR1212;Norsk sidemål (sf vg3);Standpunkt;56;3.97
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);ENG1002;Engelsk (vg1);Standpunkt;62;4.19
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);MAT1011;Matematikk 1T (vg1 sf);Standpunkt;46;3.54
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;66;3.69
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);MAT1015;Matematikk 2P (sf vg2);Standpunkt;70;3.73
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);HIS1002;Historie (sf vg3);Standpunkt;49;4.07
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;56;4.31
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);NAT1002;Naturfag (vg1);Standpunkt;50;3.87
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);KRO1017;Kroppsøving (vg3);Standpunkt;16;4.75
+2018–19;Oslo;Lambertseter videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;36;4.11
+2018–19;Oslo;Lambertseter videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;21;4.08
+2018–19;Oslo;Lambertseter videregående skole;ENG1002;Engelsk (vg1);Standpunkt;75;4.42
+2018–19;Oslo;Lambertseter videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;56;3.75
+2018–19;Oslo;Lambertseter videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;73;3.61
+2018–19;Oslo;Lambertseter videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;49;3.91
+2018–19;Oslo;Lambertseter videregående skole;HIS1002;Historie (sf vg3);Standpunkt;19;4.2
+2018–19;Oslo;Lambertseter videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;43;4.46
+2018–19;Oslo;Lambertseter videregående skole;NAT1002;Naturfag (vg1);Standpunkt;38;4.02
+2018–19;Oslo;Lambertseter videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;76;4.96
+2018–19;Oslo;Nydalen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;55;4.13
+2018–19;Oslo;Nydalen videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;17;3.85
+2018–19;Oslo;Nydalen videregående skole;ENG1002;Engelsk (vg1);Standpunkt;52;4.33
+2018–19;Oslo;Nydalen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;40;3.56
+2018–19;Oslo;Nydalen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;74;3.72
+2018–19;Oslo;Nydalen videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;41;3.74
+2018–19;Oslo;Nydalen videregående skole;HIS1002;Historie (sf vg3);Standpunkt;31;3.96
+2018–19;Oslo;Nydalen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;72;4.28
+2018–19;Oslo;Nydalen videregående skole;NAT1002;Naturfag (vg1);Standpunkt;63;4.01
+2018–19;Oslo;Nydalen videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;71;4.84
+2018–19;Oslo;Persbråten videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;27;4.01
+2018–19;Oslo;Persbråten videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;32;3.87
+2018–19;Oslo;Persbråten videregående skole;ENG1002;Engelsk (vg1);Standpunkt;51;4.13
+2018–19;Oslo;Persbråten videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;42;3.46
+2018–19;Oslo;Persbråten videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;34;3.57
+2018–19;Oslo;Persbråten videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;44;3.68
+2018–19;Oslo;Persbråten videregående skole;HIS1002;Historie (sf vg3);Standpunkt;68;3.85
+2018–19;Oslo;Persbråten videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;68;4.16
+2018–19;Oslo;Persbråten videregående skole;NAT1002;Naturfag (vg1);Standpunkt;37;3.82
+2018–19;Oslo;Persbråten videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;34;4.69
+2018–19;Oslo;Røa videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;66;3.99
+2018–19;Oslo;Røa videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;16;3.9
+2018–19;Oslo;Røa videregående skole;ENG1002;Engelsk (vg1);Standpunkt;20;4.27
+2018–19;Oslo;Røa videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;33;3.52
+2018–19;Oslo;Røa videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;79;3.67
+2018–19;Oslo;Røa videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;36;3.72
+2018–19;Oslo;Røa videregående skole;HIS1002;Historie (sf vg3);Standpunkt;39;3.98
+2018–19;Oslo;Røa videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;76;4.22
+2018–19;Oslo;Røa videregående skole;NAT1002;Naturfag (vg1);Standpunkt;45;3.83
+2018–19;Oslo;Røa videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;45;4.8
+2018–19;Oslo;Stovner videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;72;4.09
+2018–19;Oslo;Stovner videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;58;4.07
+2018–19;Oslo;Stovner videregående skole;ENG1002;Engelsk (vg1);Standpunkt;64;4.24
+2018–19;Oslo;Stovner videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;48;3.67
+2018–19;Oslo;Stovner videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;54;3.72
+2018–19;Oslo;Stovner videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;77;3.8
+2018–19;Oslo;Stovner videregående skole;HIS1002;Historie (sf vg3);Standpunkt;36;4.24
+2018–19;Oslo;Stovner videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;52;4.46
+2018–19;Oslo;Stovner videregående skole;NAT1002;Naturfag (vg1);Standpunkt;44;3.89
+2018–19;Oslo;Stovner videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;38;4.93
+2018–19;Oslo;Ullern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;50;4.25
+2018–19;Oslo;Ullern videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;77;4.13
+2018–19;Oslo;Ullern videregående skole;ENG1002;Engelsk (vg1);Standpunkt;68;4.5
+2018–19;Oslo;Ullern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;43;3.76
+2018–19;Oslo;Ullern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;22;3.75
+2018–19;Oslo;Ullern videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;54;3.89
+2018–19;Oslo;Ullern videregående skole;HIS1002;Historie (sf vg3);Standpunkt;37;4.21
+2018–19;Oslo;Ullern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;18;4.47
+2018–19;Oslo;Ullern videregående skole;NAT1002;Naturfag (vg1);Standpunkt;46;4.15
+2018–19;Oslo;Ullern videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;18;5.01
+2018–19;Oslo;Vahl videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;51;4.2
+2018–19;Oslo;Vahl videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;24;4.02
+2018–19;Oslo;Vahl videregående skole;ENG1002;Engelsk (vg1);Standpunkt;33;4.4
+2018–19;Oslo;Vahl videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;79;3.58
+2018–19;Oslo;Vahl videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;73;3.72
+2018–19;Oslo;Vahl videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;18;3.75
+2018–19;Oslo;Vahl videregående skole;HIS1002;Historie (sf vg3);Standpunkt;19;4.19
+2018–19;Oslo;Vahl videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;32;4.46
+2018–19;Oslo;Vahl videregående skole;NAT1002;Naturfag (vg1);Standpunkt;59;4.06
+2018–19;Oslo;Vahl videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;65;5.0
+2019–20;Oslo;Blindern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;17;4.29
+2019–20;Oslo;Blindern videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;55;4.22
+2019–20;Oslo;Blindern videregående skole;ENG1002;Engelsk (vg1);Standpunkt;46;4.41
+2019–20;Oslo;Blindern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;62;3.64
+2019–20;Oslo;Blindern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;29;3.91
+2019–20;Oslo;Blindern videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;56;3.96
+2019–20;Oslo;Blindern videregående skole;HIS1002;Historie (sf vg3);Standpunkt;61;4.33
+2019–20;Oslo;Blindern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;27;4.38
+2019–20;Oslo;Blindern videregående skole;NAT1002;Naturfag (vg1);Standpunkt;76;3.96
+2019–20;Oslo;Blindern videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;15;4.81
+2019–20;Oslo;Elvebakken videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;42;4.52
+2019–20;Oslo;Elvebakken videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;77;4.2
+2019–20;Oslo;Elvebakken videregående skole;ENG1002;Engelsk (vg1);Standpunkt;44;4.61
+2019–20;Oslo;Elvebakken videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;77;3.75
+2019–20;Oslo;Elvebakken videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;71;3.91
+2019–20;Oslo;Elvebakken videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;33;4.01
+2019–20;Oslo;Elvebakken videregående skole;HIS1002;Historie (sf vg3);Standpunkt;32;4.31
+2019–20;Oslo;Elvebakken videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;54;4.6
+2019–20;Oslo;Elvebakken videregående skole;NAT1002;Naturfag (vg1);Standpunkt;32;4.04
+2019–20;Oslo;Elvebakken videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;79;5.04
+2019–20;Oslo;Fagerborg videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;60;4.31
+2019–20;Oslo;Fagerborg videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;43;4.09
+2019–20;Oslo;Fagerborg videregående skole;ENG1002;Engelsk (vg1);Standpunkt;33;4.4
+2019–20;Oslo;Fagerborg videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;78;3.82
+2019–20;Oslo;Fagerborg videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;78;3.86
+2019–20;Oslo;Fagerborg videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;34;3.91
+2019–20;Oslo;Fagerborg videregående skole;HIS1002;Historie (sf vg3);Standpunkt;37;4.26
+2019–20;Oslo;Fagerborg videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;71;4.6
+2019–20;Oslo;Fagerborg videregående skole;NAT1002;Naturfag (vg1);Standpunkt;50;4.12
+2019–20;Oslo;Fagerborg videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;76;4.99
+2019–20;Oslo;Hartvig Nissen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;18;4.39
+2019–20;Oslo;Hartvig Nissen videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;32;4.11
+2019–20;Oslo;Hartvig Nissen videregående skole;ENG1002;Engelsk (vg1);Standpunkt;22;4.68
+2019–20;Oslo;Hartvig Nissen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;37;3.69
+2019–20;Oslo;Hartvig Nissen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;66;3.73
+2019–20;Oslo;Hartvig Nissen videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;72;3.83
+2019–20;Oslo;Hartvig Nissen videregående skole;HIS1002;Historie (sf vg3);Standpunkt;47;4.3
+2019–20;Oslo;Hartvig Nissen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;76;4.61
+2019–20;Oslo;Hartvig Nissen videregående skole;NAT1002;Naturfag (vg1);Standpunkt;71;4.1
+2019–20;Oslo;Hartvig Nissen videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;31;5.13
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);NOR1211;Norsk hovedmål (sf vg3);Standpunkt;78;4.21
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);NOR1212;Norsk sidemål (sf vg3);Standpunkt;71;4.19
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);ENG1002;Engelsk (vg1);Standpunkt;55;4.39
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);MAT1011;Matematikk 1T (vg1 sf);Standpunkt;43;3.68
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;62;3.81
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);MAT1015;Matematikk 2P (sf vg2);Standpunkt;35;4.02
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);HIS1002;Historie (sf vg3);Standpunkt;28;4.25
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;47;4.47
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);NAT1002;Naturfag (vg1);Standpunkt;36;4.07
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);KRO1017;Kroppsøving (vg3);Standpunkt;67;4.93
+2019–20;Oslo;Lambertseter videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;40;4.28
+2019–20;Oslo;Lambertseter videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;43;4.23
+2019–20;Oslo;Lambertseter videregående skole;ENG1002;Engelsk (vg1);Standpunkt;43;4.46
+2019–20;Oslo;Lambertseter videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;66;3.8
+2019–20;Oslo;Lambertseter videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;15;3.89
+2019–20;Oslo;Lambertseter videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;60;4.08
+2019–20;Oslo;Lambertseter videregående skole;HIS1002;Historie (sf vg3);Standpunkt;46;4.39
+2019–20;Oslo;Lambertseter videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;17;4.7
+2019–20;Oslo;Lambertseter videregående skole;NAT1002;Naturfag (vg1);Standpunkt;65;4.09
+2019–20;Oslo;Lambertseter videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;38;5.27
+2019–20;Oslo;Nydalen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;46;4.38
+2019–20;Oslo;Nydalen videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;52;4.08
+2019–20;Oslo;Nydalen videregående skole;ENG1002;Engelsk (vg1);Standpunkt;34;4.49
+2019–20;Oslo;Nydalen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;52;3.88
+2019–20;Oslo;Nydalen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;26;3.85
+2019–20;Oslo;Nydalen videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;74;3.96
+2019–20;Oslo;Nydalen videregående skole;HIS1002;Historie (sf vg3);Standpunkt;64;4.2
+2019–20;Oslo;Nydalen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;63;4.56
+2019–20;Oslo;Nydalen videregående skole;NAT1002;Naturfag (vg1);Standpunkt;74;4.1
+2019–20;Oslo;Nydalen videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;40;5.09
+2019–20;Oslo;Persbråten videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;57;4.13
+2019–20;Oslo;Persbråten videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;45;3.86
+2019–20;Oslo;Persbråten videregående skole;ENG1002;Engelsk (vg1);Standpunkt;24;4.23
+2019–20;Oslo;Persbråten videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;60;3.61
+2019–20;Oslo;Persbråten videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;72;3.73
+2019–20;Oslo;Persbråten videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;48;3.87
+2019–20;Oslo;Persbråten videregående skole;HIS1002;Historie (sf vg3);Standpunkt;40;4.09
+2019–20;Oslo;Persbråten videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;27;4.36
+2019–20;Oslo;Persbråten videregående skole;NAT1002;Naturfag (vg1);Standpunkt;59;3.87
+2019–20;Oslo;Persbråten videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;36;4.89
+2019–20;Oslo;Røa videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;65;4.29
+2019–20;Oslo;Røa videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;32;3.98
+2019–20;Oslo;Røa videregående skole;ENG1002;Engelsk (vg1);Standpunkt;45;4.42
+2019–20;Oslo;Røa videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;29;3.62
+2019–20;Oslo;Røa videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;36;3.69
+2019–20;Oslo;Røa videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;78;3.84
+2019–20;Oslo;Røa videregående skole;HIS1002;Historie (sf vg3);Standpunkt;48;4.22
+2019–20;Oslo;Røa videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;67;4.44
+2019–20;Oslo;Røa videregående skole;NAT1002;Naturfag (vg1);Standpunkt;64;4.0
+2019–20;Oslo;Røa videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;60;4.95
+2019–20;Oslo;Stovner videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;16;4.46
+2019–20;Oslo;Stovner videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;63;4.15
+2019–20;Oslo;Stovner videregående skole;ENG1002;Engelsk (vg1);Standpunkt;33;4.59
+2019–20;Oslo;Stovner videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;23;3.69
+2019–20;Oslo;Stovner videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;50;3.84
+2019–20;Oslo;Stovner videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;77;3.93
+2019–20;Oslo;Stovner videregående skole;HIS1002;Historie (sf vg3);Standpunkt;53;4.2
+2019–20;Oslo;Stovner videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;24;4.73
+2019–20;Oslo;Stovner videregående skole;NAT1002;Naturfag (vg1);Standpunkt;63;4.11
+2019–20;Oslo;Stovner videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;48;4.96
+2019–20;Oslo;Ullern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;44;4.61
+2019–20;Oslo;Ullern videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;17;4.26
+2019–20;Oslo;Ullern videregående skole;ENG1002;Engelsk (vg1);Standpunkt;73;4.7
+2019–20;Oslo;Ullern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;61;3.74
+2019–20;Oslo;Ullern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;18;3.95
+2019–20;Oslo;Ullern videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;68;4.07
+2019–20;Oslo;Ullern videregående skole;HIS1002;Historie (sf vg3);Standpunkt;47;4.37
+2019–20;Oslo;Ullern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;19;4.56
+2019–20;Oslo;Ullern videregående skole;NAT1002;Naturfag (vg1);Standpunkt;64;4.26
+2019–20;Oslo;Ullern videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;17;5.23
+2019–20;Oslo;Vahl videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;61;4.34
+2019–20;Oslo;Vahl videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;41;4.29
+2019–20;Oslo;Vahl videregående skole;ENG1002;Engelsk (vg1);Standpunkt;56;4.58
+2019–20;Oslo;Vahl videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;51;3.93
+2019–20;Oslo;Vahl videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;67;3.91
+2019–20;Oslo;Vahl videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;17;4.12
+2019–20;Oslo;Vahl videregående skole;HIS1002;Historie (sf vg3);Standpunkt;52;4.34
+2019–20;Oslo;Vahl videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;48;4.68
+2019–20;Oslo;Vahl videregående skole;NAT1002;Naturfag (vg1);Standpunkt;19;4.09
+2019–20;Oslo;Vahl videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;75;5.12
+2020–21;Oslo;Blindern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;20;4.26
+2020–21;Oslo;Blindern videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;45;4.02
+2020–21;Oslo;Blindern videregående skole;ENG1002;Engelsk (vg1);Standpunkt;23;4.46
+2020–21;Oslo;Blindern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;68;3.75
+2020–21;Oslo;Blindern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;44;3.75
+2020–21;Oslo;Blindern videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;24;3.91
+2020–21;Oslo;Blindern videregående skole;HIS1002;Historie (sf vg3);Standpunkt;32;4.2
+2020–21;Oslo;Blindern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;47;4.44
+2020–21;Oslo;Blindern videregående skole;NAT1002;Naturfag (vg1);Standpunkt;20;4.01
+2020–21;Oslo;Blindern videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;70;4.97
+2020–21;Oslo;Elvebakken videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;50;4.31
+2020–21;Oslo;Elvebakken videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;71;4.28
+2020–21;Oslo;Elvebakken videregående skole;ENG1002;Engelsk (vg1);Standpunkt;66;4.5
+2020–21;Oslo;Elvebakken videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;68;3.71
+2020–21;Oslo;Elvebakken videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;40;3.8
+2020–21;Oslo;Elvebakken videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;20;4.1
+2020–21;Oslo;Elvebakken videregående skole;HIS1002;Historie (sf vg3);Standpunkt;43;4.28
+2020–21;Oslo;Elvebakken videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;56;4.55
+2020–21;Oslo;Elvebakken videregående skole;NAT1002;Naturfag (vg1);Standpunkt;20;4.09
+2020–21;Oslo;Elvebakken videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;25;4.99
+2020–21;Oslo;Fagerborg videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;34;4.31
+2020–21;Oslo;Fagerborg videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;78;4.09
+2020–21;Oslo;Fagerborg videregående skole;ENG1002;Engelsk (vg1);Standpunkt;72;4.44
+2020–21;Oslo;Fagerborg videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;64;3.77
+2020–21;Oslo;Fagerborg videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;19;3.9
+2020–21;Oslo;Fagerborg videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;25;3.95
+2020–21;Oslo;Fagerborg videregående skole;HIS1002;Historie (sf vg3);Standpunkt;62;4.28
+2020–21;Oslo;Fagerborg videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;18;4.46
+2020–21;Oslo;Fagerborg videregående skole;NAT1002;Naturfag (vg1);Standpunkt;35;4.11
+2020–21;Oslo;Fagerborg videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;19;5.01
+2020–21;Oslo;Hartvig Nissen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;33;4.28
+2020–21;Oslo;Hartvig Nissen videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;70;4.15
+2020–21;Oslo;Hartvig Nissen videregående skole;ENG1002;Engelsk (vg1);Standpunkt;75;4.43
+2020–21;Oslo;Hartvig Nissen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;77;3.71
+2020–21;Oslo;Hartvig Nissen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;28;3.81
+2020–21;Oslo;Hartvig Nissen videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;53;3.92
+2020–21;Oslo;Hartvig Nissen videregående skole;HIS1002;Historie (sf vg3);Standpunkt;50;4.3
+2020–21;Oslo;Hartvig Nissen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;71;4.42
+2020–21;Oslo;Hartvig Nissen videregående skole;NAT1002;Naturfag (vg1);Standpunkt;20;4.01
+2020–21;Oslo;Hartvig Nissen videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;72;4.96
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);NOR1211;Norsk hovedmål (sf vg3);Standpunkt;79;4.27
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);NOR1212;Norsk sidemål (sf vg3);Standpunkt;27;4.12
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);ENG1002;Engelsk (vg1);Standpunkt;59;4.41
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);MAT1011;Matematikk 1T (vg1 sf);Standpunkt;16;3.67
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;18;3.76
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);MAT1015;Matematikk 2P (sf vg2);Standpunkt;56;3.89
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);HIS1002;Historie (sf vg3);Standpunkt;74;4.11
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;19;4.39
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);NAT1002;Naturfag (vg1);Standpunkt;33;4.01
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);KRO1017;Kroppsøving (vg3);Standpunkt;54;4.95
+2020–21;Oslo;Lambertseter videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;43;4.41
+2020–21;Oslo;Lambertseter videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;48;4.22
+2020–21;Oslo;Lambertseter videregående skole;ENG1002;Engelsk (vg1);Standpunkt;47;4.56
+2020–21;Oslo;Lambertseter videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;76;3.86
+2020–21;Oslo;Lambertseter videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;65;4.05
+2020–21;Oslo;Lambertseter videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;74;4.0
+2020–21;Oslo;Lambertseter videregående skole;HIS1002;Historie (sf vg3);Standpunkt;66;4.32
+2020–21;Oslo;Lambertseter videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;64;4.51
+2020–21;Oslo;Lambertseter videregående skole;NAT1002;Naturfag (vg1);Standpunkt;18;4.09
+2020–21;Oslo;Lambertseter videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;74;5.06
+2020–21;Oslo;Nydalen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;69;4.37
+2020–21;Oslo;Nydalen videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;48;4.13
+2020–21;Oslo;Nydalen videregående skole;ENG1002;Engelsk (vg1);Standpunkt;20;4.5
+2020–21;Oslo;Nydalen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;36;3.67
+2020–21;Oslo;Nydalen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;41;3.82
+2020–21;Oslo;Nydalen videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;35;4.02
+2020–21;Oslo;Nydalen videregående skole;HIS1002;Historie (sf vg3);Standpunkt;40;4.24
+2020–21;Oslo;Nydalen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;24;4.46
+2020–21;Oslo;Nydalen videregående skole;NAT1002;Naturfag (vg1);Standpunkt;28;4.11
+2020–21;Oslo;Nydalen videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;39;5.02
+2020–21;Oslo;Persbråten videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;37;4.18
+2020–21;Oslo;Persbråten videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;25;3.88
+2020–21;Oslo;Persbråten videregående skole;ENG1002;Engelsk (vg1);Standpunkt;41;4.18
+2020–21;Oslo;Persbråten videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;26;3.58
+2020–21;Oslo;Persbråten videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;57;3.68
+2020–21;Oslo;Persbråten videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;51;3.86
+2020–21;Oslo;Persbråten videregående skole;HIS1002;Historie (sf vg3);Standpunkt;52;4.08
+2020–21;Oslo;Persbråten videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;41;4.39
+2020–21;Oslo;Persbråten videregående skole;NAT1002;Naturfag (vg1);Standpunkt;25;3.95
+2020–21;Oslo;Persbråten videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;36;4.69
+2020–21;Oslo;Røa videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;35;4.25
+2020–21;Oslo;Røa videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;34;3.92
+2020–21;Oslo;Røa videregående skole;ENG1002;Engelsk (vg1);Standpunkt;63;4.35
+2020–21;Oslo;Røa videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;18;3.68
+2020–21;Oslo;Røa videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;19;3.74
+2020–21;Oslo;Røa videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;73;3.87
+2020–21;Oslo;Røa videregående skole;HIS1002;Historie (sf vg3);Standpunkt;54;4.22
+2020–21;Oslo;Røa videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;79;4.46
+2020–21;Oslo;Røa videregående skole;NAT1002;Naturfag (vg1);Standpunkt;49;3.94
+2020–21;Oslo;Røa videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;74;4.89
+2020–21;Oslo;Stovner videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;31;4.36
+2020–21;Oslo;Stovner videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;35;4.17
+2020–21;Oslo;Stovner videregående skole;ENG1002;Engelsk (vg1);Standpunkt;53;4.63
+2020–21;Oslo;Stovner videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;51;3.99
+2020–21;Oslo;Stovner videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;75;3.89
+2020–21;Oslo;Stovner videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;69;4.11
+2020–21;Oslo;Stovner videregående skole;HIS1002;Historie (sf vg3);Standpunkt;51;4.36
+2020–21;Oslo;Stovner videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;58;4.48
+2020–21;Oslo;Stovner videregående skole;NAT1002;Naturfag (vg1);Standpunkt;16;4.1
+2020–21;Oslo;Stovner videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;33;5.18
+2020–21;Oslo;Ullern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;17;4.58
+2020–21;Oslo;Ullern videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;43;4.31
+2020–21;Oslo;Ullern videregående skole;ENG1002;Engelsk (vg1);Standpunkt;47;4.57
+2020–21;Oslo;Ullern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;44;3.95
+2020–21;Oslo;Ullern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;41;4.1
+2020–21;Oslo;Ullern videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;78;4.02
+2020–21;Oslo;Ullern videregående skole;HIS1002;Historie (sf vg3);Standpunkt;52;4.5
+2020–21;Oslo;Ullern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;16;4.68
+2020–21;Oslo;Ullern videregående skole;NAT1002;Naturfag (vg1);Standpunkt;47;4.18
+2020–21;Oslo;Ullern videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;32;5.27
+2020–21;Oslo;Vahl videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;19;4.5
+2020–21;Oslo;Vahl videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;39;4.22
+2020–21;Oslo;Vahl videregående skole;ENG1002;Engelsk (vg1);Standpunkt;77;4.55
+2020–21;Oslo;Vahl videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;47;3.86
+2020–21;Oslo;Vahl videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;42;4.02
+2020–21;Oslo;Vahl videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;58;4.07
+2020–21;Oslo;Vahl videregående skole;HIS1002;Historie (sf vg3);Standpunkt;33;4.31
+2020–21;Oslo;Vahl videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;22;4.62
+2020–21;Oslo;Vahl videregående skole;NAT1002;Naturfag (vg1);Standpunkt;72;4.28
+2020–21;Oslo;Vahl videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;65;5.11
+2021–22;Oslo;Blindern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;56;4.22
+2021–22;Oslo;Blindern videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;68;4.01
+2021–22;Oslo;Blindern videregående skole;ENG1002;Engelsk (vg1);Standpunkt;20;4.31
+2021–22;Oslo;Blindern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;39;3.75
+2021–22;Oslo;Blindern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;74;3.79
+2021–22;Oslo;Blindern videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;79;3.96
+2021–22;Oslo;Blindern videregående skole;HIS1002;Historie (sf vg3);Standpunkt;57;4.31
+2021–22;Oslo;Blindern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;24;4.53
+2021–22;Oslo;Blindern videregående skole;NAT1002;Naturfag (vg1);Standpunkt;66;4.16
+2021–22;Oslo;Blindern videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;50;4.94
+2021–22;Oslo;Elvebakken videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;75;4.39
+2021–22;Oslo;Elvebakken videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;72;4.27
+2021–22;Oslo;Elvebakken videregående skole;ENG1002;Engelsk (vg1);Standpunkt;28;4.55
+2021–22;Oslo;Elvebakken videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;25;3.74
+2021–22;Oslo;Elvebakken videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;62;3.77
+2021–22;Oslo;Elvebakken videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;45;4.11
+2021–22;Oslo;Elvebakken videregående skole;HIS1002;Historie (sf vg3);Standpunkt;43;4.27
+2021–22;Oslo;Elvebakken videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;57;4.48
+2021–22;Oslo;Elvebakken videregående skole;NAT1002;Naturfag (vg1);Standpunkt;51;4.02
+2021–22;Oslo;Elvebakken videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;21;5.06
+2021–22;Oslo;Fagerborg videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;30;4.36
+2021–22;Oslo;Fagerborg videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;33;4.13
+2021–22;Oslo;Fagerborg videregående skole;ENG1002;Engelsk (vg1);Standpunkt;28;4.52
+2021–22;Oslo;Fagerborg videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;78;3.88
+2021–22;Oslo;Fagerborg videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;42;3.9
+2021–22;Oslo;Fagerborg videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;65;3.92
+2021–22;Oslo;Fagerborg videregående skole;HIS1002;Historie (sf vg3);Standpunkt;38;4.26
+2021–22;Oslo;Fagerborg videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;21;4.51
+2021–22;Oslo;Fagerborg videregående skole;NAT1002;Naturfag (vg1);Standpunkt;33;4.0
+2021–22;Oslo;Fagerborg videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;57;5.11
+2021–22;Oslo;Hartvig Nissen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;77;4.27
+2021–22;Oslo;Hartvig Nissen videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;59;4.06
+2021–22;Oslo;Hartvig Nissen videregående skole;ENG1002;Engelsk (vg1);Standpunkt;38;4.45
+2021–22;Oslo;Hartvig Nissen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;58;3.71
+2021–22;Oslo;Hartvig Nissen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;34;3.82
+2021–22;Oslo;Hartvig Nissen videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;67;3.99
+2021–22;Oslo;Hartvig Nissen videregående skole;HIS1002;Historie (sf vg3);Standpunkt;45;4.18
+2021–22;Oslo;Hartvig Nissen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;29;4.57
+2021–22;Oslo;Hartvig Nissen videregående skole;NAT1002;Naturfag (vg1);Standpunkt;43;4.07
+2021–22;Oslo;Hartvig Nissen videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;63;5.0
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);NOR1211;Norsk hovedmål (sf vg3);Standpunkt;78;4.24
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);NOR1212;Norsk sidemål (sf vg3);Standpunkt;44;4.06
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);ENG1002;Engelsk (vg1);Standpunkt;16;4.43
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);MAT1011;Matematikk 1T (vg1 sf);Standpunkt;50;3.58
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;54;3.7
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);MAT1015;Matematikk 2P (sf vg2);Standpunkt;73;3.89
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);HIS1002;Historie (sf vg3);Standpunkt;43;4.16
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;20;4.59
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);NAT1002;Naturfag (vg1);Standpunkt;19;3.9
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);KRO1017;Kroppsøving (vg3);Standpunkt;51;4.95
+2021–22;Oslo;Lambertseter videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;38;4.46
+2021–22;Oslo;Lambertseter videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;29;4.2
+2021–22;Oslo;Lambertseter videregående skole;ENG1002;Engelsk (vg1);Standpunkt;64;4.56
+2021–22;Oslo;Lambertseter videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;67;3.92
+2021–22;Oslo;Lambertseter videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;29;3.91
+2021–22;Oslo;Lambertseter videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;34;3.98
+2021–22;Oslo;Lambertseter videregående skole;HIS1002;Historie (sf vg3);Standpunkt;33;4.42
+2021–22;Oslo;Lambertseter videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;43;4.63
+2021–22;Oslo;Lambertseter videregående skole;NAT1002;Naturfag (vg1);Standpunkt;42;4.1
+2021–22;Oslo;Lambertseter videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;55;5.07
+2021–22;Oslo;Nydalen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;66;4.28
+2021–22;Oslo;Nydalen videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;35;4.0
+2021–22;Oslo;Nydalen videregående skole;ENG1002;Engelsk (vg1);Standpunkt;57;4.53
+2021–22;Oslo;Nydalen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;46;3.77
+2021–22;Oslo;Nydalen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;18;3.82
+2021–22;Oslo;Nydalen videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;74;3.91
+2021–22;Oslo;Nydalen videregående skole;HIS1002;Historie (sf vg3);Standpunkt;33;4.24
+2021–22;Oslo;Nydalen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;47;4.47
+2021–22;Oslo;Nydalen videregående skole;NAT1002;Naturfag (vg1);Standpunkt;62;4.2
+2021–22;Oslo;Nydalen videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;58;4.97
+2021–22;Oslo;Persbråten videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;30;4.2
+2021–22;Oslo;Persbråten videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;67;3.91
+2021–22;Oslo;Persbråten videregående skole;ENG1002;Engelsk (vg1);Standpunkt;75;4.23
+2021–22;Oslo;Persbråten videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;46;3.67
+2021–22;Oslo;Persbråten videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;35;3.62
+2021–22;Oslo;Persbråten videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;36;3.77
+2021–22;Oslo;Persbråten videregående skole;HIS1002;Historie (sf vg3);Standpunkt;27;4.06
+2021–22;Oslo;Persbråten videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;69;4.33
+2021–22;Oslo;Persbråten videregående skole;NAT1002;Naturfag (vg1);Standpunkt;33;3.91
+2021–22;Oslo;Persbråten videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;73;4.98
+2021–22;Oslo;Røa videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;47;4.3
+2021–22;Oslo;Røa videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;71;4.02
+2021–22;Oslo;Røa videregående skole;ENG1002;Engelsk (vg1);Standpunkt;68;4.5
+2021–22;Oslo;Røa videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;65;3.68
+2021–22;Oslo;Røa videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;50;3.67
+2021–22;Oslo;Røa videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;20;3.9
+2021–22;Oslo;Røa videregående skole;HIS1002;Historie (sf vg3);Standpunkt;16;4.17
+2021–22;Oslo;Røa videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;61;4.43
+2021–22;Oslo;Røa videregående skole;NAT1002;Naturfag (vg1);Standpunkt;32;3.96
+2021–22;Oslo;Røa videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;51;5.13
+2021–22;Oslo;Stovner videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;15;4.42
+2021–22;Oslo;Stovner videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;67;4.17
+2021–22;Oslo;Stovner videregående skole;ENG1002;Engelsk (vg1);Standpunkt;72;4.48
+2021–22;Oslo;Stovner videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;16;3.81
+2021–22;Oslo;Stovner videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;33;3.79
+2021–22;Oslo;Stovner videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;58;3.98
+2021–22;Oslo;Stovner videregående skole;HIS1002;Historie (sf vg3);Standpunkt;20;4.39
+2021–22;Oslo;Stovner videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;65;4.63
+2021–22;Oslo;Stovner videregående skole;NAT1002;Naturfag (vg1);Standpunkt;32;4.16
+2021–22;Oslo;Stovner videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;19;5.13
+2021–22;Oslo;Ullern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;34;4.45
+2021–22;Oslo;Ullern videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;24;4.4
+2021–22;Oslo;Ullern videregående skole;ENG1002;Engelsk (vg1);Standpunkt;69;4.61
+2021–22;Oslo;Ullern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;76;3.97
+2021–22;Oslo;Ullern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;68;3.94
+2021–22;Oslo;Ullern videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;21;4.15
+2021–22;Oslo;Ullern videregående skole;HIS1002;Historie (sf vg3);Standpunkt;19;4.39
+2021–22;Oslo;Ullern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;52;4.69
+2021–22;Oslo;Ullern videregående skole;NAT1002;Naturfag (vg1);Standpunkt;57;4.23
+2021–22;Oslo;Ullern videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;44;5.12
+2021–22;Oslo;Vahl videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;33;4.37
+2021–22;Oslo;Vahl videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;76;4.15
+2021–22;Oslo;Vahl videregående skole;ENG1002;Engelsk (vg1);Standpunkt;25;4.52
+2021–22;Oslo;Vahl videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;42;3.74
+2021–22;Oslo;Vahl videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;27;3.84
+2021–22;Oslo;Vahl videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;73;4.04
+2021–22;Oslo;Vahl videregående skole;HIS1002;Historie (sf vg3);Standpunkt;21;4.36
+2021–22;Oslo;Vahl videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;63;4.37
+2021–22;Oslo;Vahl videregående skole;NAT1002;Naturfag (vg1);Standpunkt;64;4.07
+2021–22;Oslo;Vahl videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;40;4.95
+2022–23;Oslo;Blindern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;50;4.03
+2022–23;Oslo;Blindern videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;17;3.95
+2022–23;Oslo;Blindern videregående skole;ENG1002;Engelsk (vg1);Standpunkt;65;4.13
+2022–23;Oslo;Blindern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;27;3.43
+2022–23;Oslo;Blindern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;40;3.55
+2022–23;Oslo;Blindern videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;48;3.71
+2022–23;Oslo;Blindern videregående skole;HIS1002;Historie (sf vg3);Standpunkt;50;3.98
+2022–23;Oslo;Blindern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;71;4.22
+2022–23;Oslo;Blindern videregående skole;NAT1002;Naturfag (vg1);Standpunkt;57;3.8
+2022–23;Oslo;Blindern videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;21;4.59
+2022–23;Oslo;Elvebakken videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;23;4.11
+2022–23;Oslo;Elvebakken videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;17;3.92
+2022–23;Oslo;Elvebakken videregående skole;ENG1002;Engelsk (vg1);Standpunkt;43;4.23
+2022–23;Oslo;Elvebakken videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;67;3.54
+2022–23;Oslo;Elvebakken videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;72;3.66
+2022–23;Oslo;Elvebakken videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;58;3.73
+2022–23;Oslo;Elvebakken videregående skole;HIS1002;Historie (sf vg3);Standpunkt;68;4.11
+2022–23;Oslo;Elvebakken videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;20;4.37
+2022–23;Oslo;Elvebakken videregående skole;NAT1002;Naturfag (vg1);Standpunkt;42;3.92
+2022–23;Oslo;Elvebakken videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;20;4.86
+2022–23;Oslo;Fagerborg videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;27;4.1
+2022–23;Oslo;Fagerborg videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;25;4.01
+2022–23;Oslo;Fagerborg videregående skole;ENG1002;Engelsk (vg1);Standpunkt;77;4.22
+2022–23;Oslo;Fagerborg videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;31;3.54
+2022–23;Oslo;Fagerborg videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;34;3.62
+2022–23;Oslo;Fagerborg videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;19;3.82
+2022–23;Oslo;Fagerborg videregående skole;HIS1002;Historie (sf vg3);Standpunkt;60;4.06
+2022–23;Oslo;Fagerborg videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;70;4.38
+2022–23;Oslo;Fagerborg videregående skole;NAT1002;Naturfag (vg1);Standpunkt;42;3.79
+2022–23;Oslo;Fagerborg videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;47;4.77
+2022–23;Oslo;Hartvig Nissen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;49;4.09
+2022–23;Oslo;Hartvig Nissen videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;43;3.8
+2022–23;Oslo;Hartvig Nissen videregående skole;ENG1002;Engelsk (vg1);Standpunkt;62;4.12
+2022–23;Oslo;Hartvig Nissen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;73;3.5
+2022–23;Oslo;Hartvig Nissen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;33;3.62
+2022–23;Oslo;Hartvig Nissen videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;58;3.64
+2022–23;Oslo;Hartvig Nissen videregående skole;HIS1002;Historie (sf vg3);Standpunkt;21;4.04
+2022–23;Oslo;Hartvig Nissen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;74;4.3
+2022–23;Oslo;Hartvig Nissen videregående skole;NAT1002;Naturfag (vg1);Standpunkt;70;3.81
+2022–23;Oslo;Hartvig Nissen videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;75;4.92
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);NOR1211;Norsk hovedmål (sf vg3);Standpunkt;23;4.03
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);NOR1212;Norsk sidemål (sf vg3);Standpunkt;56;3.91
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);ENG1002;Engelsk (vg1);Standpunkt;42;4.25
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);MAT1011;Matematikk 1T (vg1 sf);Standpunkt;20;3.53
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;38;3.53
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);MAT1015;Matematikk 2P (sf vg2);Standpunkt;41;3.72
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);HIS1002;Historie (sf vg3);Standpunkt;26;3.93
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;78;4.33
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);NAT1002;Naturfag (vg1);Standpunkt;72;3.76
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);KRO1017;Kroppsøving (vg3);Standpunkt;44;4.62
+2022–23;Oslo;Lambertseter videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;47;4.23
+2022–23;Oslo;Lambertseter videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;73;3.89
+2022–23;Oslo;Lambertseter videregående skole;ENG1002;Engelsk (vg1);Standpunkt;74;4.41
+2022–23;Oslo;Lambertseter videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;31;3.71
+2022–23;Oslo;Lambertseter videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;49;3.68
+2022–23;Oslo;Lambertseter videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;67;3.79
+2022–23;Oslo;Lambertseter videregående skole;HIS1002;Historie (sf vg3);Standpunkt;22;4.2
+2022–23;Oslo;Lambertseter videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;47;4.23
+2022–23;Oslo;Lambertseter videregående skole;NAT1002;Naturfag (vg1);Standpunkt;41;3.95
+2022–23;Oslo;Lambertseter videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;31;4.86
+2022–23;Oslo;Nydalen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;51;4.13
+2022–23;Oslo;Nydalen videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;38;4.06
+2022–23;Oslo;Nydalen videregående skole;ENG1002;Engelsk (vg1);Standpunkt;68;4.28
+2022–23;Oslo;Nydalen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;21;3.57
+2022–23;Oslo;Nydalen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;50;3.7
+2022–23;Oslo;Nydalen videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;54;3.75
+2022–23;Oslo;Nydalen videregående skole;HIS1002;Historie (sf vg3);Standpunkt;77;4.11
+2022–23;Oslo;Nydalen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;70;4.21
+2022–23;Oslo;Nydalen videregående skole;NAT1002;Naturfag (vg1);Standpunkt;36;3.79
+2022–23;Oslo;Nydalen videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;53;4.82
+2022–23;Oslo;Persbråten videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;28;4.02
+2022–23;Oslo;Persbråten videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;24;3.79
+2022–23;Oslo;Persbråten videregående skole;ENG1002;Engelsk (vg1);Standpunkt;70;4.1
+2022–23;Oslo;Persbråten videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;46;3.25
+2022–23;Oslo;Persbråten videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;76;3.49
+2022–23;Oslo;Persbråten videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;63;3.59
+2022–23;Oslo;Persbråten videregående skole;HIS1002;Historie (sf vg3);Standpunkt;42;3.9
+2022–23;Oslo;Persbråten videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;77;4.24
+2022–23;Oslo;Persbråten videregående skole;NAT1002;Naturfag (vg1);Standpunkt;68;3.62
+2022–23;Oslo;Persbråten videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;31;4.65
+2022–23;Oslo;Røa videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;47;4.12
+2022–23;Oslo;Røa videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;21;3.83
+2022–23;Oslo;Røa videregående skole;ENG1002;Engelsk (vg1);Standpunkt;79;4.23
+2022–23;Oslo;Røa videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;60;3.43
+2022–23;Oslo;Røa videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;27;3.35
+2022–23;Oslo;Røa videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;48;3.72
+2022–23;Oslo;Røa videregående skole;HIS1002;Historie (sf vg3);Standpunkt;53;3.89
+2022–23;Oslo;Røa videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;32;4.28
+2022–23;Oslo;Røa videregående skole;NAT1002;Naturfag (vg1);Standpunkt;20;3.85
+2022–23;Oslo;Røa videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;37;4.75
+2022–23;Oslo;Stovner videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;26;4.18
+2022–23;Oslo;Stovner videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;29;3.87
+2022–23;Oslo;Stovner videregående skole;ENG1002;Engelsk (vg1);Standpunkt;73;4.3
+2022–23;Oslo;Stovner videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;27;3.68
+2022–23;Oslo;Stovner videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;68;3.67
+2022–23;Oslo;Stovner videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;43;3.77
+2022–23;Oslo;Stovner videregående skole;HIS1002;Historie (sf vg3);Standpunkt;54;4.15
+2022–23;Oslo;Stovner videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;58;4.36
+2022–23;Oslo;Stovner videregående skole;NAT1002;Naturfag (vg1);Standpunkt;46;3.97
+2022–23;Oslo;Stovner videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;56;4.8
+2022–23;Oslo;Ullern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;76;4.23
+2022–23;Oslo;Ullern videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;51;3.99
+2022–23;Oslo;Ullern videregående skole;ENG1002;Engelsk (vg1);Standpunkt;42;4.35
+2022–23;Oslo;Ullern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;18;3.79
+2022–23;Oslo;Ullern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;59;3.69
+2022–23;Oslo;Ullern videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;79;3.93
+2022–23;Oslo;Ullern videregående skole;HIS1002;Historie (sf vg3);Standpunkt;29;4.28
+2022–23;Oslo;Ullern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;77;4.47
+2022–23;Oslo;Ullern videregående skole;NAT1002;Naturfag (vg1);Standpunkt;43;3.95
+2022–23;Oslo;Ullern videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;61;5.05
+2022–23;Oslo;Vahl videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;32;4.25
+2022–23;Oslo;Vahl videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;22;4.06
+2022–23;Oslo;Vahl videregående skole;ENG1002;Engelsk (vg1);Standpunkt;25;4.28
+2022–23;Oslo;Vahl videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;23;3.52
+2022–23;Oslo;Vahl videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;60;3.79
+2022–23;Oslo;Vahl videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;22;3.69
+2022–23;Oslo;Vahl videregående skole;HIS1002;Historie (sf vg3);Standpunkt;52;4.16
+2022–23;Oslo;Vahl videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;28;4.35
+2022–23;Oslo;Vahl videregående skole;NAT1002;Naturfag (vg1);Standpunkt;48;3.99
+2022–23;Oslo;Vahl videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;16;5.0
+2023–24;Oslo;Blindern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;70;4.02
+2023–24;Oslo;Blindern videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;25;3.85
+2023–24;Oslo;Blindern videregående skole;ENG1002;Engelsk (vg1);Standpunkt;40;4.32
+2023–24;Oslo;Blindern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;29;3.44
+2023–24;Oslo;Blindern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;44;3.41
+2023–24;Oslo;Blindern videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;28;3.56
+2023–24;Oslo;Blindern videregående skole;HIS1002;Historie (sf vg3);Standpunkt;36;4.02
+2023–24;Oslo;Blindern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;75;4.2
+2023–24;Oslo;Blindern videregående skole;NAT1002;Naturfag (vg1);Standpunkt;68;3.78
+2023–24;Oslo;Blindern videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;38;4.75
+2023–24;Oslo;Elvebakken videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;72;4.12
+2023–24;Oslo;Elvebakken videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;76;3.95
+2023–24;Oslo;Elvebakken videregående skole;ENG1002;Engelsk (vg1);Standpunkt;48;4.27
+2023–24;Oslo;Elvebakken videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;59;3.59
+2023–24;Oslo;Elvebakken videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;43;3.73
+2023–24;Oslo;Elvebakken videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;37;3.74
+2023–24;Oslo;Elvebakken videregående skole;HIS1002;Historie (sf vg3);Standpunkt;79;4.27
+2023–24;Oslo;Elvebakken videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;23;4.29
+2023–24;Oslo;Elvebakken videregående skole;NAT1002;Naturfag (vg1);Standpunkt;28;3.93
+2023–24;Oslo;Elvebakken videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;35;4.93
+2023–24;Oslo;Fagerborg videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;35;4.21
+2023–24;Oslo;Fagerborg videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;51;3.86
+2023–24;Oslo;Fagerborg videregående skole;ENG1002;Engelsk (vg1);Standpunkt;48;4.24
+2023–24;Oslo;Fagerborg videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;64;3.6
+2023–24;Oslo;Fagerborg videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;77;3.74
+2023–24;Oslo;Fagerborg videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;63;3.75
+2023–24;Oslo;Fagerborg videregående skole;HIS1002;Historie (sf vg3);Standpunkt;53;4.01
+2023–24;Oslo;Fagerborg videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;24;4.32
+2023–24;Oslo;Fagerborg videregående skole;NAT1002;Naturfag (vg1);Standpunkt;56;3.9
+2023–24;Oslo;Fagerborg videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;20;4.9
+2023–24;Oslo;Hartvig Nissen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;43;4.2
+2023–24;Oslo;Hartvig Nissen videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;76;3.78
+2023–24;Oslo;Hartvig Nissen videregående skole;ENG1002;Engelsk (vg1);Standpunkt;40;4.17
+2023–24;Oslo;Hartvig Nissen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;78;3.53
+2023–24;Oslo;Hartvig Nissen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;76;3.46
+2023–24;Oslo;Hartvig Nissen videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;18;3.8
+2023–24;Oslo;Hartvig Nissen videregående skole;HIS1002;Historie (sf vg3);Standpunkt;46;4.08
+2023–24;Oslo;Hartvig Nissen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;62;4.21
+2023–24;Oslo;Hartvig Nissen videregående skole;NAT1002;Naturfag (vg1);Standpunkt;55;3.9
+2023–24;Oslo;Hartvig Nissen videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;49;4.75
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);NOR1211;Norsk hovedmål (sf vg3);Standpunkt;19;4.1
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);NOR1212;Norsk sidemål (sf vg3);Standpunkt;77;3.85
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);ENG1002;Engelsk (vg1);Standpunkt;40;4.23
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);MAT1011;Matematikk 1T (vg1 sf);Standpunkt;44;3.47
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;72;3.59
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);MAT1015;Matematikk 2P (sf vg2);Standpunkt;79;3.7
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);HIS1002;Historie (sf vg3);Standpunkt;32;3.96
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;22;4.23
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);NAT1002;Naturfag (vg1);Standpunkt;42;3.77
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);KRO1017;Kroppsøving (vg3);Standpunkt;47;4.7
+2023–24;Oslo;Lambertseter videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;47;4.13
+2023–24;Oslo;Lambertseter videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;57;3.97
+2023–24;Oslo;Lambertseter videregående skole;ENG1002;Engelsk (vg1);Standpunkt;58;4.24
+2023–24;Oslo;Lambertseter videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;65;3.64
+2023–24;Oslo;Lambertseter videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;18;3.67
+2023–24;Oslo;Lambertseter videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;23;3.82
+2023–24;Oslo;Lambertseter videregående skole;HIS1002;Historie (sf vg3);Standpunkt;41;4.16
+2023–24;Oslo;Lambertseter videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;67;4.39
+2023–24;Oslo;Lambertseter videregående skole;NAT1002;Naturfag (vg1);Standpunkt;32;4.01
+2023–24;Oslo;Lambertseter videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;49;4.88
+2023–24;Oslo;Nydalen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;41;4.19
+2023–24;Oslo;Nydalen videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;67;3.88
+2023–24;Oslo;Nydalen videregående skole;ENG1002;Engelsk (vg1);Standpunkt;26;4.37
+2023–24;Oslo;Nydalen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;28;3.44
+2023–24;Oslo;Nydalen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;38;3.6
+2023–24;Oslo;Nydalen videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;25;3.72
+2023–24;Oslo;Nydalen videregående skole;HIS1002;Historie (sf vg3);Standpunkt;38;4.07
+2023–24;Oslo;Nydalen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;56;4.38
+2023–24;Oslo;Nydalen videregående skole;NAT1002;Naturfag (vg1);Standpunkt;71;3.94
+2023–24;Oslo;Nydalen videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;77;4.73
+2023–24;Oslo;Persbråten videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;43;3.86
+2023–24;Oslo;Persbråten videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;25;3.78
+2023–24;Oslo;Persbråten videregående skole;ENG1002;Engelsk (vg1);Standpunkt;32;3.97
+2023–24;Oslo;Persbråten videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;68;3.35
+2023–24;Oslo;Persbråten videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;19;3.4
+2023–24;Oslo;Persbråten videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;47;3.59
+2023–24;Oslo;Persbråten videregående skole;HIS1002;Historie (sf vg3);Standpunkt;39;3.75
+2023–24;Oslo;Persbråten videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;57;4.08
+2023–24;Oslo;Persbråten videregående skole;NAT1002;Naturfag (vg1);Standpunkt;42;3.74
+2023–24;Oslo;Persbråten videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;52;4.67
+2023–24;Oslo;Røa videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;79;4.13
+2023–24;Oslo;Røa videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;49;3.89
+2023–24;Oslo;Røa videregående skole;ENG1002;Engelsk (vg1);Standpunkt;64;4.12
+2023–24;Oslo;Røa videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;78;3.46
+2023–24;Oslo;Røa videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;47;3.62
+2023–24;Oslo;Røa videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;36;3.65
+2023–24;Oslo;Røa videregående skole;HIS1002;Historie (sf vg3);Standpunkt;70;3.97
+2023–24;Oslo;Røa videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;39;4.19
+2023–24;Oslo;Røa videregående skole;NAT1002;Naturfag (vg1);Standpunkt;44;3.75
+2023–24;Oslo;Røa videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;56;4.67
+2023–24;Oslo;Stovner videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;47;4.07
+2023–24;Oslo;Stovner videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;34;3.82
+2023–24;Oslo;Stovner videregående skole;ENG1002;Engelsk (vg1);Standpunkt;51;4.3
+2023–24;Oslo;Stovner videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;70;3.61
+2023–24;Oslo;Stovner videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;39;3.75
+2023–24;Oslo;Stovner videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;70;3.76
+2023–24;Oslo;Stovner videregående skole;HIS1002;Historie (sf vg3);Standpunkt;60;4.11
+2023–24;Oslo;Stovner videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;49;4.3
+2023–24;Oslo;Stovner videregående skole;NAT1002;Naturfag (vg1);Standpunkt;33;3.95
+2023–24;Oslo;Stovner videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;29;4.75
+2023–24;Oslo;Ullern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;77;4.23
+2023–24;Oslo;Ullern videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;44;4.12
+2023–24;Oslo;Ullern videregående skole;ENG1002;Engelsk (vg1);Standpunkt;63;4.4
+2023–24;Oslo;Ullern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;27;3.69
+2023–24;Oslo;Ullern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;53;3.6
+2023–24;Oslo;Ullern videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;55;3.81
+2023–24;Oslo;Ullern videregående skole;HIS1002;Historie (sf vg3);Standpunkt;48;4.23
+2023–24;Oslo;Ullern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;61;4.53
+2023–24;Oslo;Ullern videregående skole;NAT1002;Naturfag (vg1);Standpunkt;79;4.08
+2023–24;Oslo;Ullern videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;18;4.98
+2023–24;Oslo;Vahl videregående skole;NOR1211;Norsk hovedmål (sf vg3);Standpunkt;77;4.18
+2023–24;Oslo;Vahl videregående skole;NOR1212;Norsk sidemål (sf vg3);Standpunkt;76;3.94
+2023–24;Oslo;Vahl videregående skole;ENG1002;Engelsk (vg1);Standpunkt;55;4.34
+2023–24;Oslo;Vahl videregående skole;MAT1011;Matematikk 1T (vg1 sf);Standpunkt;17;3.63
+2023–24;Oslo;Vahl videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Standpunkt;72;3.67
+2023–24;Oslo;Vahl videregående skole;MAT1015;Matematikk 2P (sf vg2);Standpunkt;55;3.71
+2023–24;Oslo;Vahl videregående skole;HIS1002;Historie (sf vg3);Standpunkt;74;4.02
+2023–24;Oslo;Vahl videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Standpunkt;53;4.39
+2023–24;Oslo;Vahl videregående skole;NAT1002;Naturfag (vg1);Standpunkt;72;4.02
+2023–24;Oslo;Vahl videregående skole;KRO1017;Kroppsøving (vg3);Standpunkt;36;5.04

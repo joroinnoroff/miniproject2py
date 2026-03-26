@@ -1,0 +1,721 @@
+Skoleår,Fylke,Skolenavn,Fagkode,Fagnavn,n_sp,sp_snitt,n_sk,sk_snitt,n_mu,mu_snitt,year_start,gap_written,gap_oral,written_direction
+2018–19,Oslo,Blindern videregående skole,NOR1211,Norsk hovedmål (sf vg3),79,4.29,10.0,3.56,9.0,4.23,2018,0.73,-0.05999999999999961,Lower at exam
+2018–19,Oslo,Blindern videregående skole,NOR1212,Norsk sidemål (sf vg3),45,3.96,21.0,3.55,16.0,4.26,2018,0.41000000000000014,0.2999999999999998,Lower at exam
+2018–19,Oslo,Blindern videregående skole,ENG1002,Engelsk (vg1),64,4.3,19.0,3.87,20.0,4.55,2018,0.4299999999999997,0.25,Lower at exam
+2018–19,Oslo,Blindern videregående skole,MAT1011,Matematikk 1T (vg1 sf),67,3.62,12.0,2.74,6.0,3.7,2018,0.8799999999999999,0.08000000000000007,Lower at exam
+2018–19,Oslo,Blindern videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),40,3.72,32.0,2.78,12.0,3.66,2018,0.9400000000000004,-0.06000000000000005,Lower at exam
+2018–19,Oslo,Blindern videregående skole,MAT1015,Matematikk 2P (sf vg2),46,3.92,14.0,2.93,22.0,3.99,2018,0.9899999999999998,0.07000000000000028,Lower at exam
+2018–19,Oslo,Blindern videregående skole,HIS1002,Historie (sf vg3),56,4.11,,,8.0,4.13,2018,,0.019999999999999574,
+2018–19,Oslo,Blindern videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),74,4.43,,,12.0,4.41,2018,,-0.019999999999999574,
+2018–19,Oslo,Blindern videregående skole,NAT1002,Naturfag (vg1),44,4.07,26.0,3.44,8.0,4.16,2018,0.6300000000000003,0.08999999999999986,Lower at exam
+2018–19,Oslo,Blindern videregående skole,KRO1017,Kroppsøving (vg3),60,4.94,,,,,2018,,,
+2018–19,Oslo,Elvebakken videregående skole,NOR1211,Norsk hovedmål (sf vg3),79,4.01,15.0,3.72,23.0,4.4,2018,0.2899999999999996,0.39000000000000057,Lower at exam
+2018–19,Oslo,Elvebakken videregående skole,NOR1212,Norsk sidemål (sf vg3),36,3.75,34.0,3.73,15.0,4.11,2018,0.020000000000000018,0.3600000000000003,Approximately same
+2018–19,Oslo,Elvebakken videregående skole,ENG1002,Engelsk (vg1),50,4.1,18.0,3.77,11.0,4.48,2018,0.3299999999999996,0.3800000000000008,Lower at exam
+2018–19,Oslo,Elvebakken videregående skole,MAT1011,Matematikk 1T (vg1 sf),36,3.54,8.0,2.92,5.0,3.67,2018,0.6200000000000001,0.1299999999999999,Lower at exam
+2018–19,Oslo,Elvebakken videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),54,3.45,8.0,2.69,6.0,3.69,2018,0.7600000000000002,0.23999999999999977,Lower at exam
+2018–19,Oslo,Elvebakken videregående skole,MAT1015,Matematikk 2P (sf vg2),70,3.69,17.0,3.19,14.0,3.8,2018,0.5,0.10999999999999988,Lower at exam
+2018–19,Oslo,Elvebakken videregående skole,HIS1002,Historie (sf vg3),64,3.95,,,21.0,4.2,2018,,0.25,
+2018–19,Oslo,Elvebakken videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),65,4.22,,,16.0,4.5,2018,,0.28000000000000025,
+2018–19,Oslo,Elvebakken videregående skole,NAT1002,Naturfag (vg1),33,3.84,11.0,3.38,13.0,4.16,2018,0.45999999999999996,0.3200000000000003,Lower at exam
+2018–19,Oslo,Elvebakken videregående skole,KRO1017,Kroppsøving (vg3),33,4.7,,,,,2018,,,
+2018–19,Oslo,Fagerborg videregående skole,NOR1211,Norsk hovedmål (sf vg3),70,3.99,22.0,3.55,23.0,4.2,2018,0.4400000000000004,0.20999999999999996,Lower at exam
+2018–19,Oslo,Fagerborg videregående skole,NOR1212,Norsk sidemål (sf vg3),33,3.8,34.0,3.94,6.0,4.18,2018,-0.14000000000000012,0.3799999999999999,Approximately same
+2018–19,Oslo,Fagerborg videregående skole,ENG1002,Engelsk (vg1),50,4.13,18.0,3.9,15.0,4.53,2018,0.22999999999999998,0.40000000000000036,Approximately same
+2018–19,Oslo,Fagerborg videregående skole,MAT1011,Matematikk 1T (vg1 sf),54,3.47,26.0,3.1,23.0,3.39,2018,0.3700000000000001,-0.08000000000000007,Lower at exam
+2018–19,Oslo,Fagerborg videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),42,3.55,11.0,2.81,5.0,3.64,2018,0.7399999999999998,0.0900000000000003,Lower at exam
+2018–19,Oslo,Fagerborg videregående skole,MAT1015,Matematikk 2P (sf vg2),30,3.59,20.0,3.08,17.0,3.85,2018,0.5099999999999998,0.26000000000000023,Lower at exam
+2018–19,Oslo,Fagerborg videregående skole,HIS1002,Historie (sf vg3),29,4.01,,,7.0,4.25,2018,,0.2400000000000002,
+2018–19,Oslo,Fagerborg videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),68,4.25,,,21.0,4.31,2018,,0.05999999999999961,
+2018–19,Oslo,Fagerborg videregående skole,NAT1002,Naturfag (vg1),57,3.82,33.0,3.33,19.0,4.1,2018,0.48999999999999977,0.2799999999999998,Lower at exam
+2018–19,Oslo,Fagerborg videregående skole,KRO1017,Kroppsøving (vg3),42,4.74,,,,,2018,,,
+2018–19,Oslo,Hartvig Nissen videregående skole,NOR1211,Norsk hovedmål (sf vg3),39,4.28,23.0,3.49,6.0,4.1,2018,0.79,-0.1800000000000006,Lower at exam
+2018–19,Oslo,Hartvig Nissen videregående skole,NOR1212,Norsk sidemål (sf vg3),31,3.98,32.0,3.34,23.0,4.15,2018,0.6400000000000001,0.17000000000000037,Lower at exam
+2018–19,Oslo,Hartvig Nissen videregående skole,ENG1002,Engelsk (vg1),35,4.46,11.0,3.9,23.0,4.74,2018,0.56,0.28000000000000025,Lower at exam
+2018–19,Oslo,Hartvig Nissen videregående skole,MAT1011,Matematikk 1T (vg1 sf),29,3.58,34.0,2.78,7.0,3.69,2018,0.8000000000000003,0.10999999999999988,Lower at exam
+2018–19,Oslo,Hartvig Nissen videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),75,3.78,25.0,2.85,24.0,3.83,2018,0.9299999999999997,0.050000000000000266,Lower at exam
+2018–19,Oslo,Hartvig Nissen videregående skole,MAT1015,Matematikk 2P (sf vg2),29,3.84,29.0,3.12,21.0,3.87,2018,0.7199999999999998,0.03000000000000025,Lower at exam
+2018–19,Oslo,Hartvig Nissen videregående skole,HIS1002,Historie (sf vg3),63,4.25,,,24.0,4.29,2018,,0.040000000000000036,
+2018–19,Oslo,Hartvig Nissen videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),31,4.61,,,22.0,4.68,2018,,0.0699999999999994,
+2018–19,Oslo,Hartvig Nissen videregående skole,NAT1002,Naturfag (vg1),46,4.0,32.0,3.52,5.0,3.98,2018,0.48,-0.020000000000000018,Lower at exam
+2018–19,Oslo,Hartvig Nissen videregående skole,KRO1017,Kroppsøving (vg3),40,5.0,,,,,2018,,,
+2018–19,Oslo,Katedralskolen (Oslo katedralskole),NOR1211,Norsk hovedmål (sf vg3),56,4.22,22.0,3.47,18.0,4.44,2018,0.7499999999999996,0.22000000000000064,Lower at exam
+2018–19,Oslo,Katedralskolen (Oslo katedralskole),NOR1212,Norsk sidemål (sf vg3),16,4.24,9.0,3.4,22.0,4.27,2018,0.8400000000000003,0.02999999999999936,Lower at exam
+2018–19,Oslo,Katedralskolen (Oslo katedralskole),ENG1002,Engelsk (vg1),34,4.35,11.0,3.55,14.0,4.64,2018,0.7999999999999998,0.29000000000000004,Lower at exam
+2018–19,Oslo,Katedralskolen (Oslo katedralskole),MAT1011,Matematikk 1T (vg1 sf),69,3.72,20.0,2.76,18.0,3.72,2018,0.9600000000000004,0.0,Lower at exam
+2018–19,Oslo,Katedralskolen (Oslo katedralskole),MAT1012,Matematikk 1P (vg1 sf/yf),65,3.86,9.0,2.61,24.0,3.78,2018,1.25,-0.08000000000000007,Lower at exam
+2018–19,Oslo,Katedralskolen (Oslo katedralskole),MAT1015,Matematikk 2P (sf vg2),39,3.83,33.0,2.92,21.0,4.02,2018,0.9100000000000001,0.1899999999999995,Lower at exam
+2018–19,Oslo,Katedralskolen (Oslo katedralskole),HIS1002,Historie (sf vg3),21,4.2,,,24.0,4.19,2018,,-0.009999999999999787,
+2018–19,Oslo,Katedralskolen (Oslo katedralskole),SAF1001,Samfunnskunnskap (vg2/vg3),43,4.48,,,18.0,4.57,2018,,0.08999999999999986,
+2018–19,Oslo,Katedralskolen (Oslo katedralskole),NAT1002,Naturfag (vg1),58,3.95,23.0,3.41,13.0,4.22,2018,0.54,0.2699999999999996,Lower at exam
+2018–19,Oslo,Katedralskolen (Oslo katedralskole),KRO1017,Kroppsøving (vg3),72,4.96,,,,,2018,,,
+2018–19,Oslo,Lambertseter videregående skole,NOR1211,Norsk hovedmål (sf vg3),35,4.04,29.0,3.42,14.0,4.28,2018,0.6200000000000001,0.2400000000000002,Lower at exam
+2018–19,Oslo,Lambertseter videregående skole,NOR1212,Norsk sidemål (sf vg3),39,3.68,24.0,3.79,17.0,4.34,2018,-0.10999999999999988,0.6599999999999997,Approximately same
+2018–19,Oslo,Lambertseter videregående skole,ENG1002,Engelsk (vg1),22,4.19,28.0,3.99,8.0,4.47,2018,0.20000000000000018,0.27999999999999936,Approximately same
+2018–19,Oslo,Lambertseter videregående skole,MAT1011,Matematikk 1T (vg1 sf),52,3.45,20.0,2.87,15.0,3.74,2018,0.5800000000000001,0.29000000000000004,Lower at exam
+2018–19,Oslo,Lambertseter videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),71,3.49,25.0,2.86,12.0,3.6,2018,0.6300000000000003,0.10999999999999988,Lower at exam
+2018–19,Oslo,Lambertseter videregående skole,MAT1015,Matematikk 2P (sf vg2),25,3.72,19.0,3.07,23.0,3.82,2018,0.6500000000000004,0.09999999999999964,Lower at exam
+2018–19,Oslo,Lambertseter videregående skole,HIS1002,Historie (sf vg3),62,4.0,,,11.0,4.09,2018,,0.08999999999999986,
+2018–19,Oslo,Lambertseter videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),26,4.22,,,19.0,4.38,2018,,0.16000000000000014,
+2018–19,Oslo,Lambertseter videregående skole,NAT1002,Naturfag (vg1),17,3.76,21.0,3.5,20.0,3.96,2018,0.2599999999999998,0.20000000000000018,Lower at exam
+2018–19,Oslo,Lambertseter videregående skole,KRO1017,Kroppsøving (vg3),24,4.77,,,,,2018,,,
+2018–19,Oslo,Nydalen videregående skole,NOR1211,Norsk hovedmål (sf vg3),20,4.06,17.0,3.56,23.0,4.33,2018,0.49999999999999956,0.27000000000000046,Lower at exam
+2018–19,Oslo,Nydalen videregående skole,NOR1212,Norsk sidemål (sf vg3),23,3.74,8.0,3.57,21.0,4.19,2018,0.17000000000000037,0.4500000000000002,Approximately same
+2018–19,Oslo,Nydalen videregående skole,ENG1002,Engelsk (vg1),34,4.07,31.0,3.82,15.0,4.66,2018,0.25000000000000044,0.5899999999999999,Lower at exam
+2018–19,Oslo,Nydalen videregående skole,MAT1011,Matematikk 1T (vg1 sf),61,3.48,20.0,2.64,15.0,3.63,2018,0.8399999999999999,0.1499999999999999,Lower at exam
+2018–19,Oslo,Nydalen videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),54,3.49,19.0,2.88,8.0,3.79,2018,0.6100000000000003,0.2999999999999998,Lower at exam
+2018–19,Oslo,Nydalen videregående skole,MAT1015,Matematikk 2P (sf vg2),54,3.61,23.0,2.98,5.0,3.79,2018,0.6299999999999999,0.18000000000000016,Lower at exam
+2018–19,Oslo,Nydalen videregående skole,HIS1002,Historie (sf vg3),53,3.89,,,17.0,4.18,2018,,0.2899999999999996,
+2018–19,Oslo,Nydalen videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),63,4.29,,,5.0,4.44,2018,,0.15000000000000036,
+2018–19,Oslo,Nydalen videregående skole,NAT1002,Naturfag (vg1),51,3.71,15.0,3.07,7.0,4.06,2018,0.6400000000000001,0.34999999999999964,Lower at exam
+2018–19,Oslo,Nydalen videregående skole,KRO1017,Kroppsøving (vg3),21,4.61,,,,,2018,,,
+2018–19,Oslo,Persbråten videregående skole,NOR1211,Norsk hovedmål (sf vg3),68,4.1,17.0,3.48,10.0,4.23,2018,0.6199999999999997,0.13000000000000078,Lower at exam
+2018–19,Oslo,Persbråten videregående skole,NOR1212,Norsk sidemål (sf vg3),43,3.82,16.0,3.75,20.0,4.11,2018,0.06999999999999984,0.2900000000000005,Approximately same
+2018–19,Oslo,Persbråten videregående skole,ENG1002,Engelsk (vg1),51,4.15,24.0,3.78,8.0,4.56,2018,0.37000000000000055,0.40999999999999925,Lower at exam
+2018–19,Oslo,Persbråten videregående skole,MAT1011,Matematikk 1T (vg1 sf),55,3.48,34.0,2.75,13.0,3.45,2018,0.73,-0.029999999999999805,Lower at exam
+2018–19,Oslo,Persbråten videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),18,3.57,14.0,2.65,23.0,3.6,2018,0.9199999999999999,0.03000000000000025,Lower at exam
+2018–19,Oslo,Persbråten videregående skole,MAT1015,Matematikk 2P (sf vg2),47,3.71,8.0,3.04,7.0,3.82,2018,0.6699999999999999,0.10999999999999988,Lower at exam
+2018–19,Oslo,Persbråten videregående skole,HIS1002,Historie (sf vg3),33,3.93,,,13.0,4.23,2018,,0.30000000000000027,
+2018–19,Oslo,Persbråten videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),18,4.15,,,5.0,4.51,2018,,0.35999999999999943,
+2018–19,Oslo,Persbråten videregående skole,NAT1002,Naturfag (vg1),56,3.71,15.0,3.46,7.0,3.97,2018,0.25,0.26000000000000023,Lower at exam
+2018–19,Oslo,Persbråten videregående skole,KRO1017,Kroppsøving (vg3),52,4.66,,,,,2018,,,
+2018–19,Oslo,Røa videregående skole,NOR1211,Norsk hovedmål (sf vg3),34,4.07,29.0,3.64,14.0,4.27,2018,0.43000000000000016,0.1999999999999993,Lower at exam
+2018–19,Oslo,Røa videregående skole,NOR1212,Norsk sidemål (sf vg3),27,3.84,29.0,3.44,5.0,4.23,2018,0.3999999999999999,0.39000000000000057,Lower at exam
+2018–19,Oslo,Røa videregående skole,ENG1002,Engelsk (vg1),66,4.26,17.0,3.57,18.0,4.35,2018,0.69,0.08999999999999986,Lower at exam
+2018–19,Oslo,Røa videregående skole,MAT1011,Matematikk 1T (vg1 sf),25,3.58,13.0,2.61,12.0,3.68,2018,0.9700000000000002,0.10000000000000009,Lower at exam
+2018–19,Oslo,Røa videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),17,3.37,27.0,2.61,12.0,3.57,2018,0.7600000000000002,0.19999999999999973,Lower at exam
+2018–19,Oslo,Røa videregående skole,MAT1015,Matematikk 2P (sf vg2),42,3.64,22.0,3.05,15.0,3.96,2018,0.5900000000000003,0.31999999999999984,Lower at exam
+2018–19,Oslo,Røa videregående skole,HIS1002,Historie (sf vg3),17,3.99,,,18.0,4.17,2018,,0.17999999999999972,
+2018–19,Oslo,Røa videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),21,4.21,,,11.0,4.38,2018,,0.16999999999999993,
+2018–19,Oslo,Røa videregående skole,NAT1002,Naturfag (vg1),37,3.77,28.0,3.25,23.0,4.18,2018,0.52,0.4099999999999997,Lower at exam
+2018–19,Oslo,Røa videregående skole,KRO1017,Kroppsøving (vg3),57,4.68,,,,,2018,,,
+2018–19,Oslo,Stovner videregående skole,NOR1211,Norsk hovedmål (sf vg3),35,3.95,29.0,3.53,5.0,4.17,2018,0.4200000000000004,0.21999999999999975,Lower at exam
+2018–19,Oslo,Stovner videregående skole,NOR1212,Norsk sidemål (sf vg3),17,3.79,25.0,3.67,5.0,4.19,2018,0.1200000000000001,0.40000000000000036,Approximately same
+2018–19,Oslo,Stovner videregående skole,ENG1002,Engelsk (vg1),53,4.17,17.0,3.51,5.0,4.53,2018,0.6600000000000001,0.3600000000000003,Lower at exam
+2018–19,Oslo,Stovner videregående skole,MAT1011,Matematikk 1T (vg1 sf),20,3.5,10.0,2.7,18.0,3.79,2018,0.7999999999999998,0.29000000000000004,Lower at exam
+2018–19,Oslo,Stovner videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),39,3.46,10.0,2.66,15.0,3.64,2018,0.7999999999999998,0.18000000000000016,Lower at exam
+2018–19,Oslo,Stovner videregående skole,MAT1015,Matematikk 2P (sf vg2),53,3.68,19.0,3.45,14.0,4.0,2018,0.22999999999999998,0.31999999999999984,Approximately same
+2018–19,Oslo,Stovner videregående skole,HIS1002,Historie (sf vg3),52,3.96,,,17.0,4.33,2018,,0.3700000000000001,
+2018–19,Oslo,Stovner videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),74,4.18,,,7.0,4.51,2018,,0.33000000000000007,
+2018–19,Oslo,Stovner videregående skole,NAT1002,Naturfag (vg1),61,3.82,26.0,3.27,24.0,3.94,2018,0.5499999999999998,0.1200000000000001,Lower at exam
+2018–19,Oslo,Stovner videregående skole,KRO1017,Kroppsøving (vg3),64,4.71,,,,,2018,,,
+2018–19,Oslo,Ullern videregående skole,NOR1211,Norsk hovedmål (sf vg3),64,4.13,33.0,3.52,6.0,4.35,2018,0.6099999999999999,0.21999999999999975,Lower at exam
+2018–19,Oslo,Ullern videregående skole,NOR1212,Norsk sidemål (sf vg3),60,4.0,16.0,3.53,5.0,4.12,2018,0.4700000000000002,0.1200000000000001,Lower at exam
+2018–19,Oslo,Ullern videregående skole,ENG1002,Engelsk (vg1),79,4.29,31.0,3.86,8.0,4.61,2018,0.43000000000000016,0.3200000000000003,Lower at exam
+2018–19,Oslo,Ullern videregående skole,MAT1011,Matematikk 1T (vg1 sf),63,3.63,20.0,3.1,23.0,3.76,2018,0.5299999999999998,0.1299999999999999,Lower at exam
+2018–19,Oslo,Ullern videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),31,3.7,29.0,2.68,21.0,3.82,2018,1.02,0.11999999999999966,Lower at exam
+2018–19,Oslo,Ullern videregående skole,MAT1015,Matematikk 2P (sf vg2),16,3.81,8.0,2.98,7.0,3.88,2018,0.8300000000000001,0.06999999999999984,Lower at exam
+2018–19,Oslo,Ullern videregående skole,HIS1002,Historie (sf vg3),25,4.17,,,7.0,4.29,2018,,0.1200000000000001,
+2018–19,Oslo,Ullern videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),47,4.57,,,20.0,4.55,2018,,-0.020000000000000462,
+2018–19,Oslo,Ullern videregående skole,NAT1002,Naturfag (vg1),58,3.82,21.0,3.3,9.0,4.11,2018,0.52,0.2900000000000005,Lower at exam
+2018–19,Oslo,Ullern videregående skole,KRO1017,Kroppsøving (vg3),77,4.85,,,,,2018,,,
+2018–19,Oslo,Vahl videregående skole,NOR1211,Norsk hovedmål (sf vg3),49,4.1,34.0,3.49,9.0,4.53,2018,0.6099999999999994,0.4300000000000006,Lower at exam
+2018–19,Oslo,Vahl videregående skole,NOR1212,Norsk sidemål (sf vg3),74,3.98,8.0,3.8,22.0,4.19,2018,0.18000000000000016,0.2100000000000004,Approximately same
+2018–19,Oslo,Vahl videregående skole,ENG1002,Engelsk (vg1),75,4.29,21.0,3.81,11.0,4.54,2018,0.48,0.25,Lower at exam
+2018–19,Oslo,Vahl videregående skole,MAT1011,Matematikk 1T (vg1 sf),15,3.6,9.0,2.63,12.0,3.46,2018,0.9700000000000002,-0.14000000000000012,Lower at exam
+2018–19,Oslo,Vahl videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),73,3.76,22.0,2.72,8.0,3.88,2018,1.0399999999999996,0.1200000000000001,Lower at exam
+2018–19,Oslo,Vahl videregående skole,MAT1015,Matematikk 2P (sf vg2),20,3.8,24.0,2.94,15.0,3.8,2018,0.8599999999999999,0.0,Lower at exam
+2018–19,Oslo,Vahl videregående skole,HIS1002,Historie (sf vg3),53,4.17,,,17.0,4.42,2018,,0.25,
+2018–19,Oslo,Vahl videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),77,4.31,,,19.0,4.44,2018,,0.13000000000000078,
+2018–19,Oslo,Vahl videregående skole,NAT1002,Naturfag (vg1),73,3.92,33.0,3.53,19.0,4.01,2018,0.3900000000000001,0.08999999999999986,Lower at exam
+2018–19,Oslo,Vahl videregående skole,KRO1017,Kroppsøving (vg3),53,4.99,,,,,2018,,,
+2019–20,Oslo,Blindern videregående skole,NOR1211,Norsk hovedmål (sf vg3),74,4.39,,,,,2019,,,
+2019–20,Oslo,Blindern videregående skole,NOR1212,Norsk sidemål (sf vg3),27,4.06,,,,,2019,,,
+2019–20,Oslo,Blindern videregående skole,ENG1002,Engelsk (vg1),66,4.55,,,,,2019,,,
+2019–20,Oslo,Blindern videregående skole,MAT1011,Matematikk 1T (vg1 sf),67,3.71,,,,,2019,,,
+2019–20,Oslo,Blindern videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),45,3.91,,,,,2019,,,
+2019–20,Oslo,Blindern videregående skole,MAT1015,Matematikk 2P (sf vg2),62,3.92,,,,,2019,,,
+2019–20,Oslo,Blindern videregående skole,HIS1002,Historie (sf vg3),52,4.28,,,,,2019,,,
+2019–20,Oslo,Blindern videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),73,4.61,,,,,2019,,,
+2019–20,Oslo,Blindern videregående skole,NAT1002,Naturfag (vg1),45,4.24,,,,,2019,,,
+2019–20,Oslo,Blindern videregående skole,KRO1017,Kroppsøving (vg3),27,4.94,,,,,2019,,,
+2019–20,Oslo,Elvebakken videregående skole,NOR1211,Norsk hovedmål (sf vg3),30,4.17,,,,,2019,,,
+2019–20,Oslo,Elvebakken videregående skole,NOR1212,Norsk sidemål (sf vg3),78,4.1,,,,,2019,,,
+2019–20,Oslo,Elvebakken videregående skole,ENG1002,Engelsk (vg1),78,4.23,,,,,2019,,,
+2019–20,Oslo,Elvebakken videregående skole,MAT1011,Matematikk 1T (vg1 sf),45,3.69,,,,,2019,,,
+2019–20,Oslo,Elvebakken videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),24,3.77,,,,,2019,,,
+2019–20,Oslo,Elvebakken videregående skole,MAT1015,Matematikk 2P (sf vg2),47,3.75,,,,,2019,,,
+2019–20,Oslo,Elvebakken videregående skole,HIS1002,Historie (sf vg3),43,4.23,,,,,2019,,,
+2019–20,Oslo,Elvebakken videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),69,4.31,,,,,2019,,,
+2019–20,Oslo,Elvebakken videregående skole,NAT1002,Naturfag (vg1),55,3.96,,,,,2019,,,
+2019–20,Oslo,Elvebakken videregående skole,KRO1017,Kroppsøving (vg3),24,4.89,,,,,2019,,,
+2019–20,Oslo,Fagerborg videregående skole,NOR1211,Norsk hovedmål (sf vg3),74,4.29,,,,,2019,,,
+2019–20,Oslo,Fagerborg videregående skole,NOR1212,Norsk sidemål (sf vg3),19,3.95,,,,,2019,,,
+2019–20,Oslo,Fagerborg videregående skole,ENG1002,Engelsk (vg1),51,4.4,,,,,2019,,,
+2019–20,Oslo,Fagerborg videregående skole,MAT1011,Matematikk 1T (vg1 sf),25,3.69,,,,,2019,,,
+2019–20,Oslo,Fagerborg videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),74,3.59,,,,,2019,,,
+2019–20,Oslo,Fagerborg videregående skole,MAT1015,Matematikk 2P (sf vg2),58,3.71,,,,,2019,,,
+2019–20,Oslo,Fagerborg videregående skole,HIS1002,Historie (sf vg3),33,4.19,,,,,2019,,,
+2019–20,Oslo,Fagerborg videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),78,4.51,,,,,2019,,,
+2019–20,Oslo,Fagerborg videregående skole,NAT1002,Naturfag (vg1),41,3.95,,,,,2019,,,
+2019–20,Oslo,Fagerborg videregående skole,KRO1017,Kroppsøving (vg3),26,4.81,,,,,2019,,,
+2019–20,Oslo,Hartvig Nissen videregående skole,NOR1211,Norsk hovedmål (sf vg3),27,4.51,,,,,2019,,,
+2019–20,Oslo,Hartvig Nissen videregående skole,NOR1212,Norsk sidemål (sf vg3),75,4.18,,,,,2019,,,
+2019–20,Oslo,Hartvig Nissen videregående skole,ENG1002,Engelsk (vg1),23,4.64,,,,,2019,,,
+2019–20,Oslo,Hartvig Nissen videregående skole,MAT1011,Matematikk 1T (vg1 sf),25,3.94,,,,,2019,,,
+2019–20,Oslo,Hartvig Nissen videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),41,3.98,,,,,2019,,,
+2019–20,Oslo,Hartvig Nissen videregående skole,MAT1015,Matematikk 2P (sf vg2),28,3.83,,,,,2019,,,
+2019–20,Oslo,Hartvig Nissen videregående skole,HIS1002,Historie (sf vg3),72,4.39,,,,,2019,,,
+2019–20,Oslo,Hartvig Nissen videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),29,4.49,,,,,2019,,,
+2019–20,Oslo,Hartvig Nissen videregående skole,NAT1002,Naturfag (vg1),72,4.12,,,,,2019,,,
+2019–20,Oslo,Hartvig Nissen videregående skole,KRO1017,Kroppsøving (vg3),27,5.0,,,,,2019,,,
+2019–20,Oslo,Katedralskolen (Oslo katedralskole),NOR1211,Norsk hovedmål (sf vg3),64,4.44,,,,,2019,,,
+2019–20,Oslo,Katedralskolen (Oslo katedralskole),NOR1212,Norsk sidemål (sf vg3),42,4.22,,,,,2019,,,
+2019–20,Oslo,Katedralskolen (Oslo katedralskole),ENG1002,Engelsk (vg1),76,4.62,,,,,2019,,,
+2019–20,Oslo,Katedralskolen (Oslo katedralskole),MAT1011,Matematikk 1T (vg1 sf),38,3.86,,,,,2019,,,
+2019–20,Oslo,Katedralskolen (Oslo katedralskole),MAT1012,Matematikk 1P (vg1 sf/yf),28,3.87,,,,,2019,,,
+2019–20,Oslo,Katedralskolen (Oslo katedralskole),MAT1015,Matematikk 2P (sf vg2),68,4.25,,,,,2019,,,
+2019–20,Oslo,Katedralskolen (Oslo katedralskole),HIS1002,Historie (sf vg3),39,4.44,,,,,2019,,,
+2019–20,Oslo,Katedralskolen (Oslo katedralskole),SAF1001,Samfunnskunnskap (vg2/vg3),63,4.64,,,,,2019,,,
+2019–20,Oslo,Katedralskolen (Oslo katedralskole),NAT1002,Naturfag (vg1),71,4.22,,,,,2019,,,
+2019–20,Oslo,Katedralskolen (Oslo katedralskole),KRO1017,Kroppsøving (vg3),22,5.24,,,,,2019,,,
+2019–20,Oslo,Lambertseter videregående skole,NOR1211,Norsk hovedmål (sf vg3),29,4.15,,,,,2019,,,
+2019–20,Oslo,Lambertseter videregående skole,NOR1212,Norsk sidemål (sf vg3),59,3.93,,,,,2019,,,
+2019–20,Oslo,Lambertseter videregående skole,ENG1002,Engelsk (vg1),36,4.3,,,,,2019,,,
+2019–20,Oslo,Lambertseter videregående skole,MAT1011,Matematikk 1T (vg1 sf),74,3.48,,,,,2019,,,
+2019–20,Oslo,Lambertseter videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),69,3.77,,,,,2019,,,
+2019–20,Oslo,Lambertseter videregående skole,MAT1015,Matematikk 2P (sf vg2),49,3.77,,,,,2019,,,
+2019–20,Oslo,Lambertseter videregående skole,HIS1002,Historie (sf vg3),77,4.07,,,,,2019,,,
+2019–20,Oslo,Lambertseter videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),56,4.37,,,,,2019,,,
+2019–20,Oslo,Lambertseter videregående skole,NAT1002,Naturfag (vg1),62,4.06,,,,,2019,,,
+2019–20,Oslo,Lambertseter videregående skole,KRO1017,Kroppsøving (vg3),56,4.88,,,,,2019,,,
+2019–20,Oslo,Nydalen videregående skole,NOR1211,Norsk hovedmål (sf vg3),68,4.14,,,,,2019,,,
+2019–20,Oslo,Nydalen videregående skole,NOR1212,Norsk sidemål (sf vg3),56,3.93,,,,,2019,,,
+2019–20,Oslo,Nydalen videregående skole,ENG1002,Engelsk (vg1),49,4.22,,,,,2019,,,
+2019–20,Oslo,Nydalen videregående skole,MAT1011,Matematikk 1T (vg1 sf),46,3.52,,,,,2019,,,
+2019–20,Oslo,Nydalen videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),53,3.61,,,,,2019,,,
+2019–20,Oslo,Nydalen videregående skole,MAT1015,Matematikk 2P (sf vg2),75,3.73,,,,,2019,,,
+2019–20,Oslo,Nydalen videregående skole,HIS1002,Historie (sf vg3),64,4.07,,,,,2019,,,
+2019–20,Oslo,Nydalen videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),38,4.28,,,,,2019,,,
+2019–20,Oslo,Nydalen videregående skole,NAT1002,Naturfag (vg1),27,3.8,,,,,2019,,,
+2019–20,Oslo,Nydalen videregående skole,KRO1017,Kroppsøving (vg3),69,4.85,,,,,2019,,,
+2019–20,Oslo,Persbråten videregående skole,NOR1211,Norsk hovedmål (sf vg3),72,4.12,,,,,2019,,,
+2019–20,Oslo,Persbråten videregående skole,NOR1212,Norsk sidemål (sf vg3),31,4.05,,,,,2019,,,
+2019–20,Oslo,Persbråten videregående skole,ENG1002,Engelsk (vg1),35,4.29,,,,,2019,,,
+2019–20,Oslo,Persbråten videregående skole,MAT1011,Matematikk 1T (vg1 sf),70,3.6,,,,,2019,,,
+2019–20,Oslo,Persbråten videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),26,3.73,,,,,2019,,,
+2019–20,Oslo,Persbråten videregående skole,MAT1015,Matematikk 2P (sf vg2),47,3.8,,,,,2019,,,
+2019–20,Oslo,Persbråten videregående skole,HIS1002,Historie (sf vg3),22,4.09,,,,,2019,,,
+2019–20,Oslo,Persbråten videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),60,4.41,,,,,2019,,,
+2019–20,Oslo,Persbråten videregående skole,NAT1002,Naturfag (vg1),62,3.95,,,,,2019,,,
+2019–20,Oslo,Persbråten videregående skole,KRO1017,Kroppsøving (vg3),42,4.84,,,,,2019,,,
+2019–20,Oslo,Røa videregående skole,NOR1211,Norsk hovedmål (sf vg3),31,4.16,,,,,2019,,,
+2019–20,Oslo,Røa videregående skole,NOR1212,Norsk sidemål (sf vg3),60,4.05,,,,,2019,,,
+2019–20,Oslo,Røa videregående skole,ENG1002,Engelsk (vg1),63,4.42,,,,,2019,,,
+2019–20,Oslo,Røa videregående skole,MAT1011,Matematikk 1T (vg1 sf),52,3.55,,,,,2019,,,
+2019–20,Oslo,Røa videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),15,3.77,,,,,2019,,,
+2019–20,Oslo,Røa videregående skole,MAT1015,Matematikk 2P (sf vg2),21,3.89,,,,,2019,,,
+2019–20,Oslo,Røa videregående skole,HIS1002,Historie (sf vg3),46,4.13,,,,,2019,,,
+2019–20,Oslo,Røa videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),35,4.4,,,,,2019,,,
+2019–20,Oslo,Røa videregående skole,NAT1002,Naturfag (vg1),50,4.0,,,,,2019,,,
+2019–20,Oslo,Røa videregående skole,KRO1017,Kroppsøving (vg3),67,4.97,,,,,2019,,,
+2019–20,Oslo,Stovner videregående skole,NOR1211,Norsk hovedmål (sf vg3),30,4.21,,,,,2019,,,
+2019–20,Oslo,Stovner videregående skole,NOR1212,Norsk sidemål (sf vg3),61,4.02,,,,,2019,,,
+2019–20,Oslo,Stovner videregående skole,ENG1002,Engelsk (vg1),15,4.24,,,,,2019,,,
+2019–20,Oslo,Stovner videregående skole,MAT1011,Matematikk 1T (vg1 sf),47,3.71,,,,,2019,,,
+2019–20,Oslo,Stovner videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),75,3.54,,,,,2019,,,
+2019–20,Oslo,Stovner videregående skole,MAT1015,Matematikk 2P (sf vg2),27,3.8,,,,,2019,,,
+2019–20,Oslo,Stovner videregående skole,HIS1002,Historie (sf vg3),61,4.2,,,,,2019,,,
+2019–20,Oslo,Stovner videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),22,4.44,,,,,2019,,,
+2019–20,Oslo,Stovner videregående skole,NAT1002,Naturfag (vg1),31,3.89,,,,,2019,,,
+2019–20,Oslo,Stovner videregående skole,KRO1017,Kroppsøving (vg3),54,4.81,,,,,2019,,,
+2019–20,Oslo,Ullern videregående skole,NOR1211,Norsk hovedmål (sf vg3),42,4.32,,,,,2019,,,
+2019–20,Oslo,Ullern videregående skole,NOR1212,Norsk sidemål (sf vg3),31,4.2,,,,,2019,,,
+2019–20,Oslo,Ullern videregående skole,ENG1002,Engelsk (vg1),77,4.46,,,,,2019,,,
+2019–20,Oslo,Ullern videregående skole,MAT1011,Matematikk 1T (vg1 sf),42,3.71,,,,,2019,,,
+2019–20,Oslo,Ullern videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),67,3.85,,,,,2019,,,
+2019–20,Oslo,Ullern videregående skole,MAT1015,Matematikk 2P (sf vg2),61,4.05,,,,,2019,,,
+2019–20,Oslo,Ullern videregående skole,HIS1002,Historie (sf vg3),67,4.35,,,,,2019,,,
+2019–20,Oslo,Ullern videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),55,4.63,,,,,2019,,,
+2019–20,Oslo,Ullern videregående skole,NAT1002,Naturfag (vg1),16,4.11,,,,,2019,,,
+2019–20,Oslo,Ullern videregående skole,KRO1017,Kroppsøving (vg3),25,4.88,,,,,2019,,,
+2019–20,Oslo,Vahl videregående skole,NOR1211,Norsk hovedmål (sf vg3),15,4.46,,,,,2019,,,
+2019–20,Oslo,Vahl videregående skole,NOR1212,Norsk sidemål (sf vg3),24,4.09,,,,,2019,,,
+2019–20,Oslo,Vahl videregående skole,ENG1002,Engelsk (vg1),49,4.52,,,,,2019,,,
+2019–20,Oslo,Vahl videregående skole,MAT1011,Matematikk 1T (vg1 sf),40,3.77,,,,,2019,,,
+2019–20,Oslo,Vahl videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),73,3.82,,,,,2019,,,
+2019–20,Oslo,Vahl videregående skole,MAT1015,Matematikk 2P (sf vg2),57,3.94,,,,,2019,,,
+2019–20,Oslo,Vahl videregående skole,HIS1002,Historie (sf vg3),48,4.27,,,,,2019,,,
+2019–20,Oslo,Vahl videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),47,4.54,,,,,2019,,,
+2019–20,Oslo,Vahl videregående skole,NAT1002,Naturfag (vg1),39,4.08,,,,,2019,,,
+2019–20,Oslo,Vahl videregående skole,KRO1017,Kroppsøving (vg3),63,5.01,,,,,2019,,,
+2020–21,Oslo,Blindern videregående skole,NOR1211,Norsk hovedmål (sf vg3),67,4.41,,,,,2020,,,
+2020–21,Oslo,Blindern videregående skole,NOR1212,Norsk sidemål (sf vg3),34,4.25,,,,,2020,,,
+2020–21,Oslo,Blindern videregående skole,ENG1002,Engelsk (vg1),49,4.58,,,,,2020,,,
+2020–21,Oslo,Blindern videregående skole,MAT1011,Matematikk 1T (vg1 sf),39,3.93,,,,,2020,,,
+2020–21,Oslo,Blindern videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),31,3.85,,,,,2020,,,
+2020–21,Oslo,Blindern videregående skole,MAT1015,Matematikk 2P (sf vg2),34,4.22,,,,,2020,,,
+2020–21,Oslo,Blindern videregående skole,HIS1002,Historie (sf vg3),30,4.18,,,,,2020,,,
+2020–21,Oslo,Blindern videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),74,4.67,,,,,2020,,,
+2020–21,Oslo,Blindern videregående skole,NAT1002,Naturfag (vg1),55,4.01,,,,,2020,,,
+2020–21,Oslo,Blindern videregående skole,KRO1017,Kroppsøving (vg3),72,4.97,,,,,2020,,,
+2020–21,Oslo,Elvebakken videregående skole,NOR1211,Norsk hovedmål (sf vg3),77,4.08,,,,,2020,,,
+2020–21,Oslo,Elvebakken videregående skole,NOR1212,Norsk sidemål (sf vg3),34,3.92,,,,,2020,,,
+2020–21,Oslo,Elvebakken videregående skole,ENG1002,Engelsk (vg1),68,4.33,,,,,2020,,,
+2020–21,Oslo,Elvebakken videregående skole,MAT1011,Matematikk 1T (vg1 sf),63,3.62,,,,,2020,,,
+2020–21,Oslo,Elvebakken videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),16,3.78,,,,,2020,,,
+2020–21,Oslo,Elvebakken videregående skole,MAT1015,Matematikk 2P (sf vg2),28,3.76,,,,,2020,,,
+2020–21,Oslo,Elvebakken videregående skole,HIS1002,Historie (sf vg3),46,4.27,,,,,2020,,,
+2020–21,Oslo,Elvebakken videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),50,4.36,,,,,2020,,,
+2020–21,Oslo,Elvebakken videregående skole,NAT1002,Naturfag (vg1),49,3.89,,,,,2020,,,
+2020–21,Oslo,Elvebakken videregående skole,KRO1017,Kroppsøving (vg3),58,4.93,,,,,2020,,,
+2020–21,Oslo,Fagerborg videregående skole,NOR1211,Norsk hovedmål (sf vg3),51,4.07,,,,,2020,,,
+2020–21,Oslo,Fagerborg videregående skole,NOR1212,Norsk sidemål (sf vg3),24,3.92,,,,,2020,,,
+2020–21,Oslo,Fagerborg videregående skole,ENG1002,Engelsk (vg1),66,4.35,,,,,2020,,,
+2020–21,Oslo,Fagerborg videregående skole,MAT1011,Matematikk 1T (vg1 sf),33,3.55,,,,,2020,,,
+2020–21,Oslo,Fagerborg videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),50,3.68,,,,,2020,,,
+2020–21,Oslo,Fagerborg videregående skole,MAT1015,Matematikk 2P (sf vg2),31,3.79,,,,,2020,,,
+2020–21,Oslo,Fagerborg videregående skole,HIS1002,Historie (sf vg3),21,4.3,,,,,2020,,,
+2020–21,Oslo,Fagerborg videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),74,4.39,,,,,2020,,,
+2020–21,Oslo,Fagerborg videregående skole,NAT1002,Naturfag (vg1),15,4.02,,,,,2020,,,
+2020–21,Oslo,Fagerborg videregående skole,KRO1017,Kroppsøving (vg3),50,4.9,,,,,2020,,,
+2020–21,Oslo,Hartvig Nissen videregående skole,NOR1211,Norsk hovedmål (sf vg3),38,4.44,,,,,2020,,,
+2020–21,Oslo,Hartvig Nissen videregående skole,NOR1212,Norsk sidemål (sf vg3),79,4.12,,,,,2020,,,
+2020–21,Oslo,Hartvig Nissen videregående skole,ENG1002,Engelsk (vg1),74,4.51,,,,,2020,,,
+2020–21,Oslo,Hartvig Nissen videregående skole,MAT1011,Matematikk 1T (vg1 sf),75,3.83,,,,,2020,,,
+2020–21,Oslo,Hartvig Nissen videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),35,3.83,,,,,2020,,,
+2020–21,Oslo,Hartvig Nissen videregående skole,MAT1015,Matematikk 2P (sf vg2),31,4.11,,,,,2020,,,
+2020–21,Oslo,Hartvig Nissen videregående skole,HIS1002,Historie (sf vg3),71,4.52,,,,,2020,,,
+2020–21,Oslo,Hartvig Nissen videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),38,4.57,,,,,2020,,,
+2020–21,Oslo,Hartvig Nissen videregående skole,NAT1002,Naturfag (vg1),54,4.28,,,,,2020,,,
+2020–21,Oslo,Hartvig Nissen videregående skole,KRO1017,Kroppsøving (vg3),16,4.99,,,,,2020,,,
+2020–21,Oslo,Katedralskolen (Oslo katedralskole),NOR1211,Norsk hovedmål (sf vg3),67,4.59,,,,,2020,,,
+2020–21,Oslo,Katedralskolen (Oslo katedralskole),NOR1212,Norsk sidemål (sf vg3),45,4.23,,,,,2020,,,
+2020–21,Oslo,Katedralskolen (Oslo katedralskole),ENG1002,Engelsk (vg1),55,4.6,,,,,2020,,,
+2020–21,Oslo,Katedralskolen (Oslo katedralskole),MAT1011,Matematikk 1T (vg1 sf),55,3.86,,,,,2020,,,
+2020–21,Oslo,Katedralskolen (Oslo katedralskole),MAT1012,Matematikk 1P (vg1 sf/yf),43,3.99,,,,,2020,,,
+2020–21,Oslo,Katedralskolen (Oslo katedralskole),MAT1015,Matematikk 2P (sf vg2),23,4.1,,,,,2020,,,
+2020–21,Oslo,Katedralskolen (Oslo katedralskole),HIS1002,Historie (sf vg3),72,4.45,,,,,2020,,,
+2020–21,Oslo,Katedralskolen (Oslo katedralskole),SAF1001,Samfunnskunnskap (vg2/vg3),50,4.66,,,,,2020,,,
+2020–21,Oslo,Katedralskolen (Oslo katedralskole),NAT1002,Naturfag (vg1),34,4.24,,,,,2020,,,
+2020–21,Oslo,Katedralskolen (Oslo katedralskole),KRO1017,Kroppsøving (vg3),18,5.18,,,,,2020,,,
+2020–21,Oslo,Lambertseter videregående skole,NOR1211,Norsk hovedmål (sf vg3),44,4.17,,,,,2020,,,
+2020–21,Oslo,Lambertseter videregående skole,NOR1212,Norsk sidemål (sf vg3),29,3.94,,,,,2020,,,
+2020–21,Oslo,Lambertseter videregående skole,ENG1002,Engelsk (vg1),58,4.26,,,,,2020,,,
+2020–21,Oslo,Lambertseter videregående skole,MAT1011,Matematikk 1T (vg1 sf),35,3.52,,,,,2020,,,
+2020–21,Oslo,Lambertseter videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),17,3.73,,,,,2020,,,
+2020–21,Oslo,Lambertseter videregående skole,MAT1015,Matematikk 2P (sf vg2),29,3.83,,,,,2020,,,
+2020–21,Oslo,Lambertseter videregående skole,HIS1002,Historie (sf vg3),30,4.02,,,,,2020,,,
+2020–21,Oslo,Lambertseter videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),32,4.31,,,,,2020,,,
+2020–21,Oslo,Lambertseter videregående skole,NAT1002,Naturfag (vg1),28,3.94,,,,,2020,,,
+2020–21,Oslo,Lambertseter videregående skole,KRO1017,Kroppsøving (vg3),71,4.82,,,,,2020,,,
+2020–21,Oslo,Nydalen videregående skole,NOR1211,Norsk hovedmål (sf vg3),73,4.1,,,,,2020,,,
+2020–21,Oslo,Nydalen videregående skole,NOR1212,Norsk sidemål (sf vg3),75,4.01,,,,,2020,,,
+2020–21,Oslo,Nydalen videregående skole,ENG1002,Engelsk (vg1),33,4.32,,,,,2020,,,
+2020–21,Oslo,Nydalen videregående skole,MAT1011,Matematikk 1T (vg1 sf),79,3.55,,,,,2020,,,
+2020–21,Oslo,Nydalen videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),45,3.67,,,,,2020,,,
+2020–21,Oslo,Nydalen videregående skole,MAT1015,Matematikk 2P (sf vg2),21,3.73,,,,,2020,,,
+2020–21,Oslo,Nydalen videregående skole,HIS1002,Historie (sf vg3),52,3.99,,,,,2020,,,
+2020–21,Oslo,Nydalen videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),76,4.32,,,,,2020,,,
+2020–21,Oslo,Nydalen videregående skole,NAT1002,Naturfag (vg1),24,3.76,,,,,2020,,,
+2020–21,Oslo,Nydalen videregående skole,KRO1017,Kroppsøving (vg3),18,4.8,,,,,2020,,,
+2020–21,Oslo,Persbråten videregående skole,NOR1211,Norsk hovedmål (sf vg3),46,4.1,,,,,2020,,,
+2020–21,Oslo,Persbråten videregående skole,NOR1212,Norsk sidemål (sf vg3),75,3.91,,,,,2020,,,
+2020–21,Oslo,Persbråten videregående skole,ENG1002,Engelsk (vg1),76,4.51,,,,,2020,,,
+2020–21,Oslo,Persbråten videregående skole,MAT1011,Matematikk 1T (vg1 sf),59,3.57,,,,,2020,,,
+2020–21,Oslo,Persbråten videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),34,3.62,,,,,2020,,,
+2020–21,Oslo,Persbråten videregående skole,MAT1015,Matematikk 2P (sf vg2),65,3.92,,,,,2020,,,
+2020–21,Oslo,Persbråten videregående skole,HIS1002,Historie (sf vg3),26,4.13,,,,,2020,,,
+2020–21,Oslo,Persbråten videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),58,4.45,,,,,2020,,,
+2020–21,Oslo,Persbråten videregående skole,NAT1002,Naturfag (vg1),40,3.95,,,,,2020,,,
+2020–21,Oslo,Persbråten videregående skole,KRO1017,Kroppsøving (vg3),58,4.84,,,,,2020,,,
+2020–21,Oslo,Røa videregående skole,NOR1211,Norsk hovedmål (sf vg3),49,4.19,,,,,2020,,,
+2020–21,Oslo,Røa videregående skole,NOR1212,Norsk sidemål (sf vg3),30,4.03,,,,,2020,,,
+2020–21,Oslo,Røa videregående skole,ENG1002,Engelsk (vg1),45,4.45,,,,,2020,,,
+2020–21,Oslo,Røa videregående skole,MAT1011,Matematikk 1T (vg1 sf),49,3.66,,,,,2020,,,
+2020–21,Oslo,Røa videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),55,3.77,,,,,2020,,,
+2020–21,Oslo,Røa videregående skole,MAT1015,Matematikk 2P (sf vg2),24,4.03,,,,,2020,,,
+2020–21,Oslo,Røa videregående skole,HIS1002,Historie (sf vg3),39,4.13,,,,,2020,,,
+2020–21,Oslo,Røa videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),69,4.54,,,,,2020,,,
+2020–21,Oslo,Røa videregående skole,NAT1002,Naturfag (vg1),21,4.0,,,,,2020,,,
+2020–21,Oslo,Røa videregående skole,KRO1017,Kroppsøving (vg3),64,4.85,,,,,2020,,,
+2020–21,Oslo,Stovner videregående skole,NOR1211,Norsk hovedmål (sf vg3),16,4.18,,,,,2020,,,
+2020–21,Oslo,Stovner videregående skole,NOR1212,Norsk sidemål (sf vg3),65,3.85,,,,,2020,,,
+2020–21,Oslo,Stovner videregående skole,ENG1002,Engelsk (vg1),73,4.31,,,,,2020,,,
+2020–21,Oslo,Stovner videregående skole,MAT1011,Matematikk 1T (vg1 sf),78,3.56,,,,,2020,,,
+2020–21,Oslo,Stovner videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),21,3.77,,,,,2020,,,
+2020–21,Oslo,Stovner videregående skole,MAT1015,Matematikk 2P (sf vg2),29,3.71,,,,,2020,,,
+2020–21,Oslo,Stovner videregående skole,HIS1002,Historie (sf vg3),20,4.01,,,,,2020,,,
+2020–21,Oslo,Stovner videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),71,4.45,,,,,2020,,,
+2020–21,Oslo,Stovner videregående skole,NAT1002,Naturfag (vg1),71,3.89,,,,,2020,,,
+2020–21,Oslo,Stovner videregående skole,KRO1017,Kroppsøving (vg3),20,4.96,,,,,2020,,,
+2020–21,Oslo,Ullern videregående skole,NOR1211,Norsk hovedmål (sf vg3),52,4.39,,,,,2020,,,
+2020–21,Oslo,Ullern videregående skole,NOR1212,Norsk sidemål (sf vg3),19,4.13,,,,,2020,,,
+2020–21,Oslo,Ullern videregående skole,ENG1002,Engelsk (vg1),74,4.44,,,,,2020,,,
+2020–21,Oslo,Ullern videregående skole,MAT1011,Matematikk 1T (vg1 sf),62,3.69,,,,,2020,,,
+2020–21,Oslo,Ullern videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),66,4.03,,,,,2020,,,
+2020–21,Oslo,Ullern videregående skole,MAT1015,Matematikk 2P (sf vg2),31,4.09,,,,,2020,,,
+2020–21,Oslo,Ullern videregående skole,HIS1002,Historie (sf vg3),34,4.16,,,,,2020,,,
+2020–21,Oslo,Ullern videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),64,4.53,,,,,2020,,,
+2020–21,Oslo,Ullern videregående skole,NAT1002,Naturfag (vg1),36,4.12,,,,,2020,,,
+2020–21,Oslo,Ullern videregående skole,KRO1017,Kroppsøving (vg3),74,5.02,,,,,2020,,,
+2020–21,Oslo,Vahl videregående skole,NOR1211,Norsk hovedmål (sf vg3),60,4.3,,,,,2020,,,
+2020–21,Oslo,Vahl videregående skole,NOR1212,Norsk sidemål (sf vg3),36,4.17,,,,,2020,,,
+2020–21,Oslo,Vahl videregående skole,ENG1002,Engelsk (vg1),35,4.56,,,,,2020,,,
+2020–21,Oslo,Vahl videregående skole,MAT1011,Matematikk 1T (vg1 sf),22,3.77,,,,,2020,,,
+2020–21,Oslo,Vahl videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),38,3.92,,,,,2020,,,
+2020–21,Oslo,Vahl videregående skole,MAT1015,Matematikk 2P (sf vg2),52,4.06,,,,,2020,,,
+2020–21,Oslo,Vahl videregående skole,HIS1002,Historie (sf vg3),61,4.13,,,,,2020,,,
+2020–21,Oslo,Vahl videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),74,4.44,,,,,2020,,,
+2020–21,Oslo,Vahl videregående skole,NAT1002,Naturfag (vg1),48,4.17,,,,,2020,,,
+2020–21,Oslo,Vahl videregående skole,KRO1017,Kroppsøving (vg3),26,5.07,,,,,2020,,,
+2021–22,Oslo,Blindern videregående skole,NOR1211,Norsk hovedmål (sf vg3),58,4.36,,,,,2021,,,
+2021–22,Oslo,Blindern videregående skole,NOR1212,Norsk sidemål (sf vg3),65,4.19,,,,,2021,,,
+2021–22,Oslo,Blindern videregående skole,ENG1002,Engelsk (vg1),46,4.46,,,,,2021,,,
+2021–22,Oslo,Blindern videregående skole,MAT1011,Matematikk 1T (vg1 sf),76,3.85,,,,,2021,,,
+2021–22,Oslo,Blindern videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),20,3.85,,,,,2021,,,
+2021–22,Oslo,Blindern videregående skole,MAT1015,Matematikk 2P (sf vg2),17,4.01,,,,,2021,,,
+2021–22,Oslo,Blindern videregående skole,HIS1002,Historie (sf vg3),49,4.27,,,,,2021,,,
+2021–22,Oslo,Blindern videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),18,4.48,,,,,2021,,,
+2021–22,Oslo,Blindern videregående skole,NAT1002,Naturfag (vg1),64,3.99,,,,,2021,,,
+2021–22,Oslo,Blindern videregående skole,KRO1017,Kroppsøving (vg3),32,5.05,,,,,2021,,,
+2021–22,Oslo,Elvebakken videregående skole,NOR1211,Norsk hovedmål (sf vg3),20,4.25,,,,,2021,,,
+2021–22,Oslo,Elvebakken videregående skole,NOR1212,Norsk sidemål (sf vg3),70,4.14,,,,,2021,,,
+2021–22,Oslo,Elvebakken videregående skole,ENG1002,Engelsk (vg1),44,4.39,,,,,2021,,,
+2021–22,Oslo,Elvebakken videregående skole,MAT1011,Matematikk 1T (vg1 sf),37,3.59,,,,,2021,,,
+2021–22,Oslo,Elvebakken videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),73,3.64,,,,,2021,,,
+2021–22,Oslo,Elvebakken videregående skole,MAT1015,Matematikk 2P (sf vg2),50,3.85,,,,,2021,,,
+2021–22,Oslo,Elvebakken videregående skole,HIS1002,Historie (sf vg3),17,4.08,,,,,2021,,,
+2021–22,Oslo,Elvebakken videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),58,4.33,,,,,2021,,,
+2021–22,Oslo,Elvebakken videregående skole,NAT1002,Naturfag (vg1),73,4.02,,,,,2021,,,
+2021–22,Oslo,Elvebakken videregående skole,KRO1017,Kroppsøving (vg3),22,4.8,,,,,2021,,,
+2021–22,Oslo,Fagerborg videregående skole,NOR1211,Norsk hovedmål (sf vg3),65,4.29,,,,,2021,,,
+2021–22,Oslo,Fagerborg videregående skole,NOR1212,Norsk sidemål (sf vg3),24,4.16,,,,,2021,,,
+2021–22,Oslo,Fagerborg videregående skole,ENG1002,Engelsk (vg1),60,4.4,,,,,2021,,,
+2021–22,Oslo,Fagerborg videregående skole,MAT1011,Matematikk 1T (vg1 sf),58,3.6,,,,,2021,,,
+2021–22,Oslo,Fagerborg videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),43,3.75,,,,,2021,,,
+2021–22,Oslo,Fagerborg videregående skole,MAT1015,Matematikk 2P (sf vg2),37,3.84,,,,,2021,,,
+2021–22,Oslo,Fagerborg videregående skole,HIS1002,Historie (sf vg3),62,4.32,,,,,2021,,,
+2021–22,Oslo,Fagerborg videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),39,4.52,,,,,2021,,,
+2021–22,Oslo,Fagerborg videregående skole,NAT1002,Naturfag (vg1),70,3.9,,,,,2021,,,
+2021–22,Oslo,Fagerborg videregående skole,KRO1017,Kroppsøving (vg3),76,4.83,,,,,2021,,,
+2021–22,Oslo,Hartvig Nissen videregående skole,NOR1211,Norsk hovedmål (sf vg3),44,4.46,,,,,2021,,,
+2021–22,Oslo,Hartvig Nissen videregående skole,NOR1212,Norsk sidemål (sf vg3),68,4.13,,,,,2021,,,
+2021–22,Oslo,Hartvig Nissen videregående skole,ENG1002,Engelsk (vg1),49,4.64,,,,,2021,,,
+2021–22,Oslo,Hartvig Nissen videregående skole,MAT1011,Matematikk 1T (vg1 sf),55,3.73,,,,,2021,,,
+2021–22,Oslo,Hartvig Nissen videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),73,3.83,,,,,2021,,,
+2021–22,Oslo,Hartvig Nissen videregående skole,MAT1015,Matematikk 2P (sf vg2),29,4.07,,,,,2021,,,
+2021–22,Oslo,Hartvig Nissen videregående skole,HIS1002,Historie (sf vg3),63,4.39,,,,,2021,,,
+2021–22,Oslo,Hartvig Nissen videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),22,4.59,,,,,2021,,,
+2021–22,Oslo,Hartvig Nissen videregående skole,NAT1002,Naturfag (vg1),55,4.15,,,,,2021,,,
+2021–22,Oslo,Hartvig Nissen videregående skole,KRO1017,Kroppsøving (vg3),57,5.07,,,,,2021,,,
+2021–22,Oslo,Katedralskolen (Oslo katedralskole),NOR1211,Norsk hovedmål (sf vg3),76,4.43,,,,,2021,,,
+2021–22,Oslo,Katedralskolen (Oslo katedralskole),NOR1212,Norsk sidemål (sf vg3),53,4.39,,,,,2021,,,
+2021–22,Oslo,Katedralskolen (Oslo katedralskole),ENG1002,Engelsk (vg1),65,4.68,,,,,2021,,,
+2021–22,Oslo,Katedralskolen (Oslo katedralskole),MAT1011,Matematikk 1T (vg1 sf),79,3.94,,,,,2021,,,
+2021–22,Oslo,Katedralskolen (Oslo katedralskole),MAT1012,Matematikk 1P (vg1 sf/yf),20,4.01,,,,,2021,,,
+2021–22,Oslo,Katedralskolen (Oslo katedralskole),MAT1015,Matematikk 2P (sf vg2),77,4.18,,,,,2021,,,
+2021–22,Oslo,Katedralskolen (Oslo katedralskole),HIS1002,Historie (sf vg3),23,4.53,,,,,2021,,,
+2021–22,Oslo,Katedralskolen (Oslo katedralskole),SAF1001,Samfunnskunnskap (vg2/vg3),76,4.67,,,,,2021,,,
+2021–22,Oslo,Katedralskolen (Oslo katedralskole),NAT1002,Naturfag (vg1),27,4.09,,,,,2021,,,
+2021–22,Oslo,Katedralskolen (Oslo katedralskole),KRO1017,Kroppsøving (vg3),22,5.14,,,,,2021,,,
+2021–22,Oslo,Lambertseter videregående skole,NOR1211,Norsk hovedmål (sf vg3),27,4.14,,,,,2021,,,
+2021–22,Oslo,Lambertseter videregående skole,NOR1212,Norsk sidemål (sf vg3),72,3.95,,,,,2021,,,
+2021–22,Oslo,Lambertseter videregående skole,ENG1002,Engelsk (vg1),78,4.37,,,,,2021,,,
+2021–22,Oslo,Lambertseter videregående skole,MAT1011,Matematikk 1T (vg1 sf),49,3.49,,,,,2021,,,
+2021–22,Oslo,Lambertseter videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),19,3.58,,,,,2021,,,
+2021–22,Oslo,Lambertseter videregående skole,MAT1015,Matematikk 2P (sf vg2),77,3.85,,,,,2021,,,
+2021–22,Oslo,Lambertseter videregående skole,HIS1002,Historie (sf vg3),51,4.11,,,,,2021,,,
+2021–22,Oslo,Lambertseter videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),47,4.38,,,,,2021,,,
+2021–22,Oslo,Lambertseter videregående skole,NAT1002,Naturfag (vg1),20,3.83,,,,,2021,,,
+2021–22,Oslo,Lambertseter videregående skole,KRO1017,Kroppsøving (vg3),67,4.8,,,,,2021,,,
+2021–22,Oslo,Nydalen videregående skole,NOR1211,Norsk hovedmål (sf vg3),36,4.12,,,,,2021,,,
+2021–22,Oslo,Nydalen videregående skole,NOR1212,Norsk sidemål (sf vg3),62,3.91,,,,,2021,,,
+2021–22,Oslo,Nydalen videregående skole,ENG1002,Engelsk (vg1),61,4.28,,,,,2021,,,
+2021–22,Oslo,Nydalen videregående skole,MAT1011,Matematikk 1T (vg1 sf),34,3.65,,,,,2021,,,
+2021–22,Oslo,Nydalen videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),55,3.64,,,,,2021,,,
+2021–22,Oslo,Nydalen videregående skole,MAT1015,Matematikk 2P (sf vg2),39,3.81,,,,,2021,,,
+2021–22,Oslo,Nydalen videregående skole,HIS1002,Historie (sf vg3),61,4.05,,,,,2021,,,
+2021–22,Oslo,Nydalen videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),49,4.37,,,,,2021,,,
+2021–22,Oslo,Nydalen videregående skole,NAT1002,Naturfag (vg1),58,3.84,,,,,2021,,,
+2021–22,Oslo,Nydalen videregående skole,KRO1017,Kroppsøving (vg3),64,4.82,,,,,2021,,,
+2021–22,Oslo,Persbråten videregående skole,NOR1211,Norsk hovedmål (sf vg3),40,4.15,,,,,2021,,,
+2021–22,Oslo,Persbråten videregående skole,NOR1212,Norsk sidemål (sf vg3),63,3.91,,,,,2021,,,
+2021–22,Oslo,Persbråten videregående skole,ENG1002,Engelsk (vg1),46,4.43,,,,,2021,,,
+2021–22,Oslo,Persbråten videregående skole,MAT1011,Matematikk 1T (vg1 sf),17,3.6,,,,,2021,,,
+2021–22,Oslo,Persbråten videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),68,3.64,,,,,2021,,,
+2021–22,Oslo,Persbråten videregående skole,MAT1015,Matematikk 2P (sf vg2),56,3.72,,,,,2021,,,
+2021–22,Oslo,Persbråten videregående skole,HIS1002,Historie (sf vg3),51,4.19,,,,,2021,,,
+2021–22,Oslo,Persbråten videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),15,4.39,,,,,2021,,,
+2021–22,Oslo,Persbråten videregående skole,NAT1002,Naturfag (vg1),22,3.8,,,,,2021,,,
+2021–22,Oslo,Persbråten videregående skole,KRO1017,Kroppsøving (vg3),16,4.84,,,,,2021,,,
+2021–22,Oslo,Røa videregående skole,NOR1211,Norsk hovedmål (sf vg3),31,4.05,,,,,2021,,,
+2021–22,Oslo,Røa videregående skole,NOR1212,Norsk sidemål (sf vg3),35,3.99,,,,,2021,,,
+2021–22,Oslo,Røa videregående skole,ENG1002,Engelsk (vg1),78,4.32,,,,,2021,,,
+2021–22,Oslo,Røa videregående skole,MAT1011,Matematikk 1T (vg1 sf),73,3.63,,,,,2021,,,
+2021–22,Oslo,Røa videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),46,3.78,,,,,2021,,,
+2021–22,Oslo,Røa videregående skole,MAT1015,Matematikk 2P (sf vg2),46,3.97,,,,,2021,,,
+2021–22,Oslo,Røa videregående skole,HIS1002,Historie (sf vg3),27,4.23,,,,,2021,,,
+2021–22,Oslo,Røa videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),78,4.43,,,,,2021,,,
+2021–22,Oslo,Røa videregående skole,NAT1002,Naturfag (vg1),27,4.09,,,,,2021,,,
+2021–22,Oslo,Røa videregående skole,KRO1017,Kroppsøving (vg3),34,4.95,,,,,2021,,,
+2021–22,Oslo,Stovner videregående skole,NOR1211,Norsk hovedmål (sf vg3),73,4.17,,,,,2021,,,
+2021–22,Oslo,Stovner videregående skole,NOR1212,Norsk sidemål (sf vg3),31,4.02,,,,,2021,,,
+2021–22,Oslo,Stovner videregående skole,ENG1002,Engelsk (vg1),28,4.43,,,,,2021,,,
+2021–22,Oslo,Stovner videregående skole,MAT1011,Matematikk 1T (vg1 sf),36,3.68,,,,,2021,,,
+2021–22,Oslo,Stovner videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),41,3.78,,,,,2021,,,
+2021–22,Oslo,Stovner videregående skole,MAT1015,Matematikk 2P (sf vg2),77,3.69,,,,,2021,,,
+2021–22,Oslo,Stovner videregående skole,HIS1002,Historie (sf vg3),40,4.15,,,,,2021,,,
+2021–22,Oslo,Stovner videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),29,4.3,,,,,2021,,,
+2021–22,Oslo,Stovner videregående skole,NAT1002,Naturfag (vg1),41,3.95,,,,,2021,,,
+2021–22,Oslo,Stovner videregående skole,KRO1017,Kroppsøving (vg3),27,4.93,,,,,2021,,,
+2021–22,Oslo,Ullern videregående skole,NOR1211,Norsk hovedmål (sf vg3),52,4.36,,,,,2021,,,
+2021–22,Oslo,Ullern videregående skole,NOR1212,Norsk sidemål (sf vg3),20,4.08,,,,,2021,,,
+2021–22,Oslo,Ullern videregående skole,ENG1002,Engelsk (vg1),25,4.45,,,,,2021,,,
+2021–22,Oslo,Ullern videregående skole,MAT1011,Matematikk 1T (vg1 sf),76,3.74,,,,,2021,,,
+2021–22,Oslo,Ullern videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),74,3.92,,,,,2021,,,
+2021–22,Oslo,Ullern videregående skole,MAT1015,Matematikk 2P (sf vg2),76,3.84,,,,,2021,,,
+2021–22,Oslo,Ullern videregående skole,HIS1002,Historie (sf vg3),75,4.29,,,,,2021,,,
+2021–22,Oslo,Ullern videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),44,4.56,,,,,2021,,,
+2021–22,Oslo,Ullern videregående skole,NAT1002,Naturfag (vg1),78,4.0,,,,,2021,,,
+2021–22,Oslo,Ullern videregående skole,KRO1017,Kroppsøving (vg3),51,4.99,,,,,2021,,,
+2021–22,Oslo,Vahl videregående skole,NOR1211,Norsk hovedmål (sf vg3),24,4.32,,,,,2021,,,
+2021–22,Oslo,Vahl videregående skole,NOR1212,Norsk sidemål (sf vg3),35,4.11,,,,,2021,,,
+2021–22,Oslo,Vahl videregående skole,ENG1002,Engelsk (vg1),73,4.43,,,,,2021,,,
+2021–22,Oslo,Vahl videregående skole,MAT1011,Matematikk 1T (vg1 sf),69,3.65,,,,,2021,,,
+2021–22,Oslo,Vahl videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),17,3.75,,,,,2021,,,
+2021–22,Oslo,Vahl videregående skole,MAT1015,Matematikk 2P (sf vg2),65,4.0,,,,,2021,,,
+2021–22,Oslo,Vahl videregående skole,HIS1002,Historie (sf vg3),53,4.22,,,,,2021,,,
+2021–22,Oslo,Vahl videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),28,4.49,,,,,2021,,,
+2021–22,Oslo,Vahl videregående skole,NAT1002,Naturfag (vg1),55,4.08,,,,,2021,,,
+2021–22,Oslo,Vahl videregående skole,KRO1017,Kroppsøving (vg3),55,4.98,,,,,2021,,,
+2022–23,Oslo,Blindern videregående skole,NOR1211,Norsk hovedmål (sf vg3),79,4.12,20.0,3.67,24.0,4.39,2022,0.4500000000000002,0.2699999999999996,Lower at exam
+2022–23,Oslo,Blindern videregående skole,NOR1212,Norsk sidemål (sf vg3),68,3.89,34.0,3.82,14.0,4.21,2022,0.07000000000000028,0.31999999999999984,Approximately same
+2022–23,Oslo,Blindern videregående skole,ENG1002,Engelsk (vg1),55,4.23,21.0,3.6,18.0,4.49,2022,0.6300000000000003,0.2599999999999998,Lower at exam
+2022–23,Oslo,Blindern videregående skole,MAT1011,Matematikk 1T (vg1 sf),21,3.71,28.0,2.74,21.0,3.65,2022,0.9699999999999998,-0.06000000000000005,Lower at exam
+2022–23,Oslo,Blindern videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),33,3.66,25.0,2.73,18.0,3.65,2022,0.9300000000000002,-0.010000000000000231,Lower at exam
+2022–23,Oslo,Blindern videregående skole,MAT1015,Matematikk 2P (sf vg2),31,3.89,33.0,3.0,20.0,3.87,2022,0.8900000000000001,-0.020000000000000018,Lower at exam
+2022–23,Oslo,Blindern videregående skole,HIS1002,Historie (sf vg3),54,4.05,,,13.0,4.29,2022,,0.2400000000000002,
+2022–23,Oslo,Blindern videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),47,4.46,,,15.0,4.51,2022,,0.04999999999999982,
+2022–23,Oslo,Blindern videregående skole,NAT1002,Naturfag (vg1),39,3.82,26.0,3.6,12.0,4.31,2022,0.21999999999999975,0.48999999999999977,Approximately same
+2022–23,Oslo,Blindern videregående skole,KRO1017,Kroppsøving (vg3),17,4.71,,,,,2022,,,
+2022–23,Oslo,Elvebakken videregående skole,NOR1211,Norsk hovedmål (sf vg3),59,3.94,23.0,3.51,15.0,4.38,2022,0.43000000000000016,0.43999999999999995,Lower at exam
+2022–23,Oslo,Elvebakken videregående skole,NOR1212,Norsk sidemål (sf vg3),39,3.84,11.0,3.67,7.0,4.05,2022,0.16999999999999993,0.20999999999999996,Approximately same
+2022–23,Oslo,Elvebakken videregående skole,ENG1002,Engelsk (vg1),45,4.12,8.0,3.68,23.0,4.5,2022,0.43999999999999995,0.3799999999999999,Lower at exam
+2022–23,Oslo,Elvebakken videregående skole,MAT1011,Matematikk 1T (vg1 sf),38,3.46,13.0,2.79,9.0,3.68,2022,0.6699999999999999,0.2200000000000002,Lower at exam
+2022–23,Oslo,Elvebakken videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),38,3.37,9.0,2.69,10.0,3.67,2022,0.6800000000000002,0.2999999999999998,Lower at exam
+2022–23,Oslo,Elvebakken videregående skole,MAT1015,Matematikk 2P (sf vg2),20,3.69,30.0,3.35,24.0,3.85,2022,0.33999999999999986,0.16000000000000014,Lower at exam
+2022–23,Oslo,Elvebakken videregående skole,HIS1002,Historie (sf vg3),65,4.0,,,6.0,4.17,2022,,0.16999999999999993,
+2022–23,Oslo,Elvebakken videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),72,4.12,,,11.0,4.21,2022,,0.08999999999999986,
+2022–23,Oslo,Elvebakken videregående skole,NAT1002,Naturfag (vg1),31,3.69,9.0,3.38,15.0,4.22,2022,0.31000000000000005,0.5299999999999998,Lower at exam
+2022–23,Oslo,Elvebakken videregående skole,KRO1017,Kroppsøving (vg3),71,4.65,,,,,2022,,,
+2022–23,Oslo,Fagerborg videregående skole,NOR1211,Norsk hovedmål (sf vg3),44,4.04,18.0,3.47,23.0,4.42,2022,0.5699999999999998,0.3799999999999999,Lower at exam
+2022–23,Oslo,Fagerborg videregående skole,NOR1212,Norsk sidemål (sf vg3),58,3.84,13.0,3.72,9.0,4.13,2022,0.11999999999999966,0.29000000000000004,Approximately same
+2022–23,Oslo,Fagerborg videregående skole,ENG1002,Engelsk (vg1),58,4.13,17.0,4.07,16.0,4.63,2022,0.05999999999999961,0.5,Approximately same
+2022–23,Oslo,Fagerborg videregående skole,MAT1011,Matematikk 1T (vg1 sf),58,3.39,24.0,2.7,22.0,3.65,2022,0.69,0.2599999999999998,Lower at exam
+2022–23,Oslo,Fagerborg videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),54,3.37,18.0,2.7,5.0,3.62,2022,0.6699999999999999,0.25,Lower at exam
+2022–23,Oslo,Fagerborg videregående skole,MAT1015,Matematikk 2P (sf vg2),51,3.6,28.0,2.98,24.0,3.91,2022,0.6200000000000001,0.31000000000000005,Lower at exam
+2022–23,Oslo,Fagerborg videregående skole,HIS1002,Historie (sf vg3),53,3.92,,,10.0,4.12,2022,,0.20000000000000018,
+2022–23,Oslo,Fagerborg videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),45,4.18,,,24.0,4.45,2022,,0.27000000000000046,
+2022–23,Oslo,Fagerborg videregående skole,NAT1002,Naturfag (vg1),71,3.78,10.0,3.47,9.0,3.92,2022,0.3099999999999996,0.14000000000000012,Lower at exam
+2022–23,Oslo,Fagerborg videregående skole,KRO1017,Kroppsøving (vg3),39,4.58,,,,,2022,,,
+2022–23,Oslo,Hartvig Nissen videregående skole,NOR1211,Norsk hovedmål (sf vg3),65,4.34,25.0,3.53,24.0,4.57,2022,0.81,0.23000000000000043,Lower at exam
+2022–23,Oslo,Hartvig Nissen videregående skole,NOR1212,Norsk sidemål (sf vg3),68,4.09,32.0,3.41,10.0,4.21,2022,0.6799999999999997,0.1200000000000001,Lower at exam
+2022–23,Oslo,Hartvig Nissen videregående skole,ENG1002,Engelsk (vg1),50,4.37,29.0,3.79,14.0,4.64,2022,0.5800000000000001,0.2699999999999996,Lower at exam
+2022–23,Oslo,Hartvig Nissen videregående skole,MAT1011,Matematikk 1T (vg1 sf),59,3.72,11.0,2.77,20.0,3.72,2022,0.9500000000000002,0.0,Lower at exam
+2022–23,Oslo,Hartvig Nissen videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),22,3.64,9.0,2.74,7.0,3.8,2022,0.8999999999999999,0.1599999999999997,Lower at exam
+2022–23,Oslo,Hartvig Nissen videregående skole,MAT1015,Matematikk 2P (sf vg2),21,3.84,11.0,2.86,23.0,3.91,2022,0.98,0.07000000000000028,Lower at exam
+2022–23,Oslo,Hartvig Nissen videregående skole,HIS1002,Historie (sf vg3),73,4.16,,,6.0,4.18,2022,,0.019999999999999574,
+2022–23,Oslo,Hartvig Nissen videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),58,4.56,,,17.0,4.46,2022,,-0.09999999999999964,
+2022–23,Oslo,Hartvig Nissen videregående skole,NAT1002,Naturfag (vg1),20,3.97,26.0,3.59,18.0,4.22,2022,0.38000000000000034,0.24999999999999956,Lower at exam
+2022–23,Oslo,Hartvig Nissen videregående skole,KRO1017,Kroppsøving (vg3),75,4.8,,,,,2022,,,
+2022–23,Oslo,Katedralskolen (Oslo katedralskole),NOR1211,Norsk hovedmål (sf vg3),35,4.17,8.0,3.41,12.0,4.38,2022,0.7599999999999998,0.20999999999999996,Lower at exam
+2022–23,Oslo,Katedralskolen (Oslo katedralskole),NOR1212,Norsk sidemål (sf vg3),46,3.99,13.0,3.78,13.0,4.12,2022,0.2100000000000004,0.1299999999999999,Approximately same
+2022–23,Oslo,Katedralskolen (Oslo katedralskole),ENG1002,Engelsk (vg1),29,4.36,25.0,3.73,22.0,4.74,2022,0.6300000000000003,0.3799999999999999,Lower at exam
+2022–23,Oslo,Katedralskolen (Oslo katedralskole),MAT1011,Matematikk 1T (vg1 sf),42,3.67,34.0,2.69,24.0,3.9,2022,0.98,0.22999999999999998,Lower at exam
+2022–23,Oslo,Katedralskolen (Oslo katedralskole),MAT1012,Matematikk 1P (vg1 sf/yf),62,3.91,8.0,2.62,24.0,3.85,2022,1.29,-0.06000000000000005,Lower at exam
+2022–23,Oslo,Katedralskolen (Oslo katedralskole),MAT1015,Matematikk 2P (sf vg2),27,3.85,15.0,3.03,21.0,3.83,2022,0.8200000000000003,-0.020000000000000018,Lower at exam
+2022–23,Oslo,Katedralskolen (Oslo katedralskole),HIS1002,Historie (sf vg3),77,4.18,,,16.0,4.29,2022,,0.11000000000000032,
+2022–23,Oslo,Katedralskolen (Oslo katedralskole),SAF1001,Samfunnskunnskap (vg2/vg3),31,4.6,,,5.0,4.67,2022,,0.07000000000000028,
+2022–23,Oslo,Katedralskolen (Oslo katedralskole),NAT1002,Naturfag (vg1),46,4.02,23.0,3.5,19.0,4.14,2022,0.5199999999999996,0.1200000000000001,Lower at exam
+2022–23,Oslo,Katedralskolen (Oslo katedralskole),KRO1017,Kroppsøving (vg3),79,4.9,,,,,2022,,,
+2022–23,Oslo,Lambertseter videregående skole,NOR1211,Norsk hovedmål (sf vg3),23,3.92,28.0,3.47,6.0,4.34,2022,0.44999999999999973,0.41999999999999993,Lower at exam
+2022–23,Oslo,Lambertseter videregående skole,NOR1212,Norsk sidemål (sf vg3),56,3.65,26.0,3.7,13.0,4.1,2022,-0.050000000000000266,0.44999999999999973,Approximately same
+2022–23,Oslo,Lambertseter videregående skole,ENG1002,Engelsk (vg1),33,4.17,19.0,4.0,5.0,4.55,2022,0.16999999999999993,0.3799999999999999,Approximately same
+2022–23,Oslo,Lambertseter videregående skole,MAT1011,Matematikk 1T (vg1 sf),76,3.54,14.0,2.55,12.0,3.71,2022,0.9900000000000002,0.16999999999999993,Lower at exam
+2022–23,Oslo,Lambertseter videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),32,3.5,30.0,2.89,24.0,3.67,2022,0.6099999999999999,0.16999999999999993,Lower at exam
+2022–23,Oslo,Lambertseter videregående skole,MAT1015,Matematikk 2P (sf vg2),72,3.61,21.0,3.08,14.0,3.68,2022,0.5299999999999998,0.07000000000000028,Lower at exam
+2022–23,Oslo,Lambertseter videregående skole,HIS1002,Historie (sf vg3),44,3.95,,,14.0,4.24,2022,,0.29000000000000004,
+2022–23,Oslo,Lambertseter videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),17,4.22,,,15.0,4.45,2022,,0.23000000000000043,
+2022–23,Oslo,Lambertseter videregående skole,NAT1002,Naturfag (vg1),51,3.61,33.0,3.67,12.0,4.21,2022,-0.06000000000000005,0.6000000000000001,Approximately same
+2022–23,Oslo,Lambertseter videregående skole,KRO1017,Kroppsøving (vg3),75,4.64,,,,,2022,,,
+2022–23,Oslo,Nydalen videregående skole,NOR1211,Norsk hovedmål (sf vg3),25,3.94,25.0,3.51,10.0,4.4,2022,0.43000000000000016,0.4600000000000004,Lower at exam
+2022–23,Oslo,Nydalen videregående skole,NOR1212,Norsk sidemål (sf vg3),44,3.76,21.0,3.55,23.0,4.33,2022,0.20999999999999996,0.5700000000000003,Approximately same
+2022–23,Oslo,Nydalen videregående skole,ENG1002,Engelsk (vg1),25,4.11,32.0,3.75,13.0,4.7,2022,0.3600000000000003,0.5899999999999999,Lower at exam
+2022–23,Oslo,Nydalen videregående skole,MAT1011,Matematikk 1T (vg1 sf),67,3.27,13.0,2.88,6.0,3.6,2022,0.3900000000000001,0.33000000000000007,Lower at exam
+2022–23,Oslo,Nydalen videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),78,3.33,23.0,2.79,17.0,3.65,2022,0.54,0.31999999999999984,Lower at exam
+2022–23,Oslo,Nydalen videregående skole,MAT1015,Matematikk 2P (sf vg2),73,3.51,19.0,2.83,12.0,3.92,2022,0.6799999999999997,0.41000000000000014,Lower at exam
+2022–23,Oslo,Nydalen videregående skole,HIS1002,Historie (sf vg3),73,3.83,,,19.0,4.26,2022,,0.4299999999999997,
+2022–23,Oslo,Nydalen videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),16,4.05,,,14.0,4.69,2022,,0.6400000000000006,
+2022–23,Oslo,Nydalen videregående skole,NAT1002,Naturfag (vg1),69,3.74,32.0,3.58,7.0,3.89,2022,0.16000000000000014,0.1499999999999999,Approximately same
+2022–23,Oslo,Nydalen videregående skole,KRO1017,Kroppsøving (vg3),79,4.56,,,,,2022,,,
+2022–23,Oslo,Persbråten videregående skole,NOR1211,Norsk hovedmål (sf vg3),17,3.82,13.0,3.64,15.0,4.47,2022,0.17999999999999972,0.6499999999999999,Approximately same
+2022–23,Oslo,Persbråten videregående skole,NOR1212,Norsk sidemål (sf vg3),72,3.72,17.0,3.58,11.0,4.08,2022,0.14000000000000012,0.3599999999999999,Approximately same
+2022–23,Oslo,Persbråten videregående skole,ENG1002,Engelsk (vg1),74,4.01,23.0,3.89,11.0,4.57,2022,0.11999999999999966,0.5600000000000005,Approximately same
+2022–23,Oslo,Persbråten videregående skole,MAT1011,Matematikk 1T (vg1 sf),71,3.5,15.0,2.93,10.0,3.65,2022,0.5699999999999998,0.1499999999999999,Lower at exam
+2022–23,Oslo,Persbråten videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),50,3.47,22.0,2.66,23.0,3.71,2022,0.81,0.23999999999999977,Lower at exam
+2022–23,Oslo,Persbråten videregående skole,MAT1015,Matematikk 2P (sf vg2),26,3.56,9.0,2.95,19.0,3.82,2022,0.6099999999999999,0.2599999999999998,Lower at exam
+2022–23,Oslo,Persbråten videregående skole,HIS1002,Historie (sf vg3),43,3.91,,,21.0,4.25,2022,,0.33999999999999986,
+2022–23,Oslo,Persbråten videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),64,4.01,,,10.0,4.24,2022,,0.23000000000000043,
+2022–23,Oslo,Persbråten videregående skole,NAT1002,Naturfag (vg1),19,3.79,13.0,3.55,9.0,4.04,2022,0.2400000000000002,0.25,Approximately same
+2022–23,Oslo,Persbråten videregående skole,KRO1017,Kroppsøving (vg3),61,4.46,,,,,2022,,,
+2022–23,Oslo,Røa videregående skole,NOR1211,Norsk hovedmål (sf vg3),71,4.11,22.0,3.5,23.0,4.41,2022,0.6100000000000003,0.2999999999999998,Lower at exam
+2022–23,Oslo,Røa videregående skole,NOR1212,Norsk sidemål (sf vg3),34,3.78,16.0,3.55,14.0,4.12,2022,0.22999999999999998,0.3400000000000003,Approximately same
+2022–23,Oslo,Røa videregående skole,ENG1002,Engelsk (vg1),49,4.27,17.0,4.04,23.0,4.52,2022,0.22999999999999954,0.25,Approximately same
+2022–23,Oslo,Røa videregående skole,MAT1011,Matematikk 1T (vg1 sf),65,3.51,24.0,2.51,16.0,3.82,2022,1.0,0.31000000000000005,Lower at exam
+2022–23,Oslo,Røa videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),27,3.52,33.0,2.74,11.0,3.65,2022,0.7799999999999998,0.1299999999999999,Lower at exam
+2022–23,Oslo,Røa videregående skole,MAT1015,Matematikk 2P (sf vg2),56,3.68,26.0,3.07,16.0,3.77,2022,0.6100000000000003,0.08999999999999986,Lower at exam
+2022–23,Oslo,Røa videregående skole,HIS1002,Historie (sf vg3),48,4.02,,,10.0,4.24,2022,,0.22000000000000064,
+2022–23,Oslo,Røa videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),45,4.19,,,14.0,4.71,2022,,0.5199999999999996,
+2022–23,Oslo,Røa videregående skole,NAT1002,Naturfag (vg1),67,3.72,22.0,3.4,16.0,4.03,2022,0.3200000000000003,0.31000000000000005,Lower at exam
+2022–23,Oslo,Røa videregående skole,KRO1017,Kroppsøving (vg3),57,4.77,,,,,2022,,,
+2022–23,Oslo,Stovner videregående skole,NOR1211,Norsk hovedmål (sf vg3),51,3.95,32.0,3.48,6.0,4.21,2022,0.4700000000000002,0.2599999999999998,Lower at exam
+2022–23,Oslo,Stovner videregående skole,NOR1212,Norsk sidemål (sf vg3),28,3.66,21.0,3.64,18.0,4.19,2022,0.020000000000000018,0.5300000000000002,Approximately same
+2022–23,Oslo,Stovner videregående skole,ENG1002,Engelsk (vg1),16,4.14,31.0,3.75,12.0,4.35,2022,0.3899999999999997,0.20999999999999996,Lower at exam
+2022–23,Oslo,Stovner videregående skole,MAT1011,Matematikk 1T (vg1 sf),47,3.35,14.0,2.69,13.0,3.54,2022,0.6600000000000001,0.18999999999999995,Lower at exam
+2022–23,Oslo,Stovner videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),60,3.46,11.0,2.38,15.0,3.64,2022,1.08,0.18000000000000016,Lower at exam
+2022–23,Oslo,Stovner videregående skole,MAT1015,Matematikk 2P (sf vg2),45,3.57,13.0,3.36,5.0,4.05,2022,0.20999999999999996,0.48,Approximately same
+2022–23,Oslo,Stovner videregående skole,HIS1002,Historie (sf vg3),15,3.96,,,20.0,4.25,2022,,0.29000000000000004,
+2022–23,Oslo,Stovner videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),76,4.08,,,10.0,4.44,2022,,0.3600000000000003,
+2022–23,Oslo,Stovner videregående skole,NAT1002,Naturfag (vg1),49,3.7,15.0,3.77,21.0,4.08,2022,-0.06999999999999984,0.3799999999999999,Approximately same
+2022–23,Oslo,Stovner videregående skole,KRO1017,Kroppsøving (vg3),45,4.64,,,,,2022,,,
+2022–23,Oslo,Ullern videregående skole,NOR1211,Norsk hovedmål (sf vg3),67,4.12,17.0,3.63,9.0,4.41,2022,0.4900000000000002,0.29000000000000004,Lower at exam
+2022–23,Oslo,Ullern videregående skole,NOR1212,Norsk sidemål (sf vg3),18,3.89,8.0,3.91,11.0,4.25,2022,-0.020000000000000018,0.3599999999999999,Approximately same
+2022–23,Oslo,Ullern videregående skole,ENG1002,Engelsk (vg1),54,4.22,29.0,3.84,12.0,4.63,2022,0.3799999999999999,0.41000000000000014,Lower at exam
+2022–23,Oslo,Ullern videregående skole,MAT1011,Matematikk 1T (vg1 sf),45,3.49,8.0,2.81,14.0,3.58,2022,0.6800000000000002,0.08999999999999986,Lower at exam
+2022–23,Oslo,Ullern videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),72,3.54,21.0,2.5,15.0,3.73,2022,1.04,0.18999999999999995,Lower at exam
+2022–23,Oslo,Ullern videregående skole,MAT1015,Matematikk 2P (sf vg2),43,3.78,12.0,2.7,21.0,3.85,2022,1.0799999999999996,0.07000000000000028,Lower at exam
+2022–23,Oslo,Ullern videregående skole,HIS1002,Historie (sf vg3),74,4.03,,,20.0,4.26,2022,,0.22999999999999954,
+2022–23,Oslo,Ullern videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),45,4.14,,,10.0,4.53,2022,,0.39000000000000057,
+2022–23,Oslo,Ullern videregående skole,NAT1002,Naturfag (vg1),52,3.84,33.0,3.15,9.0,4.02,2022,0.69,0.17999999999999972,Lower at exam
+2022–23,Oslo,Ullern videregående skole,KRO1017,Kroppsøving (vg3),56,4.83,,,,,2022,,,
+2022–23,Oslo,Vahl videregående skole,NOR1211,Norsk hovedmål (sf vg3),29,4.01,14.0,3.29,15.0,4.17,2022,0.7199999999999998,0.16000000000000014,Lower at exam
+2022–23,Oslo,Vahl videregående skole,NOR1212,Norsk sidemål (sf vg3),36,3.98,16.0,3.56,15.0,3.99,2022,0.41999999999999993,0.010000000000000231,Lower at exam
+2022–23,Oslo,Vahl videregående skole,ENG1002,Engelsk (vg1),65,4.24,15.0,3.89,23.0,4.48,2022,0.3500000000000001,0.2400000000000002,Lower at exam
+2022–23,Oslo,Vahl videregående skole,MAT1011,Matematikk 1T (vg1 sf),27,3.62,24.0,2.72,16.0,3.6,2022,0.8999999999999999,-0.020000000000000018,Lower at exam
+2022–23,Oslo,Vahl videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),61,3.46,14.0,2.79,18.0,3.66,2022,0.6699999999999999,0.20000000000000018,Lower at exam
+2022–23,Oslo,Vahl videregående skole,MAT1015,Matematikk 2P (sf vg2),46,3.77,17.0,2.98,20.0,3.83,2022,0.79,0.06000000000000005,Lower at exam
+2022–23,Oslo,Vahl videregående skole,HIS1002,Historie (sf vg3),74,3.91,,,11.0,4.43,2022,,0.5199999999999996,
+2022–23,Oslo,Vahl videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),44,4.18,,,13.0,4.57,2022,,0.39000000000000057,
+2022–23,Oslo,Vahl videregående skole,NAT1002,Naturfag (vg1),40,3.79,13.0,3.46,24.0,4.16,2022,0.33000000000000007,0.3700000000000001,Lower at exam
+2022–23,Oslo,Vahl videregående skole,KRO1017,Kroppsøving (vg3),69,4.7,,,,,2022,,,
+2023–24,Oslo,Blindern videregående skole,NOR1211,Norsk hovedmål (sf vg3),55,4.09,22.0,3.6,9.0,4.34,2023,0.48999999999999977,0.25,Lower at exam
+2023–24,Oslo,Blindern videregående skole,NOR1212,Norsk sidemål (sf vg3),38,4.0,14.0,3.71,5.0,4.09,2023,0.29000000000000004,0.08999999999999986,Lower at exam
+2023–24,Oslo,Blindern videregående skole,ENG1002,Engelsk (vg1),59,4.36,23.0,3.91,18.0,4.57,2023,0.4500000000000002,0.20999999999999996,Lower at exam
+2023–24,Oslo,Blindern videregående skole,MAT1011,Matematikk 1T (vg1 sf),47,3.48,28.0,2.9,11.0,3.73,2023,0.5800000000000001,0.25,Lower at exam
+2023–24,Oslo,Blindern videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),21,3.59,17.0,3.03,10.0,3.62,2023,0.56,0.03000000000000025,Lower at exam
+2023–24,Oslo,Blindern videregående skole,MAT1015,Matematikk 2P (sf vg2),69,3.81,23.0,3.04,13.0,3.91,2023,0.77,0.10000000000000009,Lower at exam
+2023–24,Oslo,Blindern videregående skole,HIS1002,Historie (sf vg3),79,3.95,,,6.0,4.2,2023,,0.25,
+2023–24,Oslo,Blindern videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),51,4.31,,,10.0,4.43,2023,,0.1200000000000001,
+2023–24,Oslo,Blindern videregående skole,NAT1002,Naturfag (vg1),32,4.03,11.0,3.48,10.0,4.13,2023,0.5500000000000003,0.09999999999999964,Lower at exam
+2023–24,Oslo,Blindern videregående skole,KRO1017,Kroppsøving (vg3),20,4.85,,,,,2023,,,
+2023–24,Oslo,Elvebakken videregående skole,NOR1211,Norsk hovedmål (sf vg3),50,4.03,11.0,3.49,13.0,4.16,2023,0.54,0.1299999999999999,Lower at exam
+2023–24,Oslo,Elvebakken videregående skole,NOR1212,Norsk sidemål (sf vg3),32,3.8,21.0,3.73,19.0,4.18,2023,0.06999999999999984,0.3799999999999999,Approximately same
+2023–24,Oslo,Elvebakken videregående skole,ENG1002,Engelsk (vg1),25,4.1,11.0,3.75,10.0,4.47,2023,0.34999999999999964,0.3700000000000001,Lower at exam
+2023–24,Oslo,Elvebakken videregående skole,MAT1011,Matematikk 1T (vg1 sf),27,3.45,21.0,2.77,18.0,3.71,2023,0.6800000000000002,0.2599999999999998,Lower at exam
+2023–24,Oslo,Elvebakken videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),56,3.24,9.0,2.64,11.0,3.74,2023,0.6000000000000001,0.5,Lower at exam
+2023–24,Oslo,Elvebakken videregående skole,MAT1015,Matematikk 2P (sf vg2),76,3.58,29.0,3.17,8.0,3.91,2023,0.41000000000000014,0.33000000000000007,Lower at exam
+2023–24,Oslo,Elvebakken videregående skole,HIS1002,Historie (sf vg3),33,3.87,,,13.0,4.29,2023,,0.41999999999999993,
+2023–24,Oslo,Elvebakken videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),70,4.18,,,12.0,4.26,2023,,0.08000000000000007,
+2023–24,Oslo,Elvebakken videregående skole,NAT1002,Naturfag (vg1),30,3.7,9.0,3.36,6.0,4.0,2023,0.3400000000000003,0.2999999999999998,Lower at exam
+2023–24,Oslo,Elvebakken videregående skole,KRO1017,Kroppsøving (vg3),73,4.75,,,,,2023,,,
+2023–24,Oslo,Fagerborg videregående skole,NOR1211,Norsk hovedmål (sf vg3),18,3.97,28.0,3.61,14.0,4.36,2023,0.3600000000000003,0.3900000000000001,Lower at exam
+2023–24,Oslo,Fagerborg videregående skole,NOR1212,Norsk sidemål (sf vg3),39,3.75,10.0,3.62,17.0,4.22,2023,0.1299999999999999,0.46999999999999975,Approximately same
+2023–24,Oslo,Fagerborg videregående skole,ENG1002,Engelsk (vg1),48,4.01,16.0,3.9,7.0,4.55,2023,0.10999999999999988,0.54,Approximately same
+2023–24,Oslo,Fagerborg videregående skole,MAT1011,Matematikk 1T (vg1 sf),63,3.54,32.0,2.87,20.0,3.39,2023,0.6699999999999999,-0.1499999999999999,Lower at exam
+2023–24,Oslo,Fagerborg videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),53,3.53,11.0,2.75,12.0,3.6,2023,0.7799999999999998,0.07000000000000028,Lower at exam
+2023–24,Oslo,Fagerborg videregående skole,MAT1015,Matematikk 2P (sf vg2),48,3.73,30.0,3.0,23.0,3.72,2023,0.73,-0.009999999999999787,Lower at exam
+2023–24,Oslo,Fagerborg videregående skole,HIS1002,Historie (sf vg3),15,3.98,,,13.0,4.21,2023,,0.22999999999999998,
+2023–24,Oslo,Fagerborg videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),33,4.18,,,18.0,4.74,2023,,0.5600000000000005,
+2023–24,Oslo,Fagerborg videregående skole,NAT1002,Naturfag (vg1),32,3.72,27.0,3.55,12.0,4.05,2023,0.17000000000000037,0.3299999999999996,Approximately same
+2023–24,Oslo,Fagerborg videregående skole,KRO1017,Kroppsøving (vg3),32,4.7,,,,,2023,,,
+2023–24,Oslo,Hartvig Nissen videregående skole,NOR1211,Norsk hovedmål (sf vg3),36,4.12,32.0,3.48,16.0,4.47,2023,0.6400000000000001,0.34999999999999964,Lower at exam
+2023–24,Oslo,Hartvig Nissen videregående skole,NOR1212,Norsk sidemål (sf vg3),38,3.96,10.0,3.67,10.0,4.26,2023,0.29000000000000004,0.2999999999999998,Lower at exam
+2023–24,Oslo,Hartvig Nissen videregående skole,ENG1002,Engelsk (vg1),35,4.42,23.0,3.76,12.0,4.62,2023,0.6600000000000001,0.20000000000000018,Lower at exam
+2023–24,Oslo,Hartvig Nissen videregående skole,MAT1011,Matematikk 1T (vg1 sf),68,3.56,26.0,2.95,20.0,3.9,2023,0.6099999999999999,0.33999999999999986,Lower at exam
+2023–24,Oslo,Hartvig Nissen videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),25,3.67,22.0,2.73,16.0,3.93,2023,0.94,0.26000000000000023,Lower at exam
+2023–24,Oslo,Hartvig Nissen videregående skole,MAT1015,Matematikk 2P (sf vg2),45,3.87,15.0,3.14,12.0,3.94,2023,0.73,0.06999999999999984,Lower at exam
+2023–24,Oslo,Hartvig Nissen videregående skole,HIS1002,Historie (sf vg3),45,4.09,,,22.0,4.22,2023,,0.1299999999999999,
+2023–24,Oslo,Hartvig Nissen videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),37,4.45,,,13.0,4.56,2023,,0.10999999999999943,
+2023–24,Oslo,Hartvig Nissen videregående skole,NAT1002,Naturfag (vg1),17,3.83,14.0,3.43,19.0,4.17,2023,0.3999999999999999,0.33999999999999986,Lower at exam
+2023–24,Oslo,Hartvig Nissen videregående skole,KRO1017,Kroppsøving (vg3),23,4.84,,,,,2023,,,
+2023–24,Oslo,Katedralskolen (Oslo katedralskole),NOR1211,Norsk hovedmål (sf vg3),17,4.21,9.0,3.29,6.0,4.36,2023,0.9199999999999999,0.15000000000000036,Lower at exam
+2023–24,Oslo,Katedralskolen (Oslo katedralskole),NOR1212,Norsk sidemål (sf vg3),27,4.11,8.0,3.63,7.0,4.3,2023,0.4800000000000004,0.1899999999999995,Lower at exam
+2023–24,Oslo,Katedralskolen (Oslo katedralskole),ENG1002,Engelsk (vg1),43,4.4,34.0,4.0,14.0,4.64,2023,0.40000000000000036,0.23999999999999932,Lower at exam
+2023–24,Oslo,Katedralskolen (Oslo katedralskole),MAT1011,Matematikk 1T (vg1 sf),72,3.7,24.0,3.07,20.0,3.77,2023,0.6300000000000003,0.06999999999999984,Lower at exam
+2023–24,Oslo,Katedralskolen (Oslo katedralskole),MAT1012,Matematikk 1P (vg1 sf/yf),40,3.75,9.0,2.62,11.0,3.78,2023,1.13,0.029999999999999805,Lower at exam
+2023–24,Oslo,Katedralskolen (Oslo katedralskole),MAT1015,Matematikk 2P (sf vg2),75,3.87,12.0,2.8,5.0,4.1,2023,1.0700000000000003,0.22999999999999954,Lower at exam
+2023–24,Oslo,Katedralskolen (Oslo katedralskole),HIS1002,Historie (sf vg3),34,4.36,,,12.0,4.5,2023,,0.13999999999999968,
+2023–24,Oslo,Katedralskolen (Oslo katedralskole),SAF1001,Samfunnskunnskap (vg2/vg3),62,4.47,,,12.0,4.61,2023,,0.14000000000000057,
+2023–24,Oslo,Katedralskolen (Oslo katedralskole),NAT1002,Naturfag (vg1),16,4.03,33.0,3.45,8.0,4.07,2023,0.5800000000000001,0.040000000000000036,Lower at exam
+2023–24,Oslo,Katedralskolen (Oslo katedralskole),KRO1017,Kroppsøving (vg3),52,5.06,,,,,2023,,,
+2023–24,Oslo,Lambertseter videregående skole,NOR1211,Norsk hovedmål (sf vg3),71,3.99,26.0,3.55,11.0,4.17,2023,0.4400000000000004,0.17999999999999972,Lower at exam
+2023–24,Oslo,Lambertseter videregående skole,NOR1212,Norsk sidemål (sf vg3),32,3.76,33.0,3.98,8.0,4.1,2023,-0.2200000000000002,0.33999999999999986,Approximately same
+2023–24,Oslo,Lambertseter videregående skole,ENG1002,Engelsk (vg1),75,4.12,20.0,3.87,23.0,4.6,2023,0.25,0.47999999999999954,Lower at exam
+2023–24,Oslo,Lambertseter videregående skole,MAT1011,Matematikk 1T (vg1 sf),29,3.39,16.0,2.96,13.0,3.54,2023,0.43000000000000016,0.1499999999999999,Lower at exam
+2023–24,Oslo,Lambertseter videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),44,3.38,33.0,2.81,11.0,3.65,2023,0.5699999999999998,0.27,Lower at exam
+2023–24,Oslo,Lambertseter videregående skole,MAT1015,Matematikk 2P (sf vg2),64,3.31,33.0,2.91,18.0,3.8,2023,0.3999999999999999,0.48999999999999977,Lower at exam
+2023–24,Oslo,Lambertseter videregående skole,HIS1002,Historie (sf vg3),63,3.91,,,20.0,4.04,2023,,0.1299999999999999,
+2023–24,Oslo,Lambertseter videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),53,4.18,,,12.0,4.37,2023,,0.1900000000000004,
+2023–24,Oslo,Lambertseter videregående skole,NAT1002,Naturfag (vg1),27,3.8,15.0,3.47,9.0,4.03,2023,0.3299999999999996,0.23000000000000043,Lower at exam
+2023–24,Oslo,Lambertseter videregående skole,KRO1017,Kroppsøving (vg3),41,4.52,,,,,2023,,,
+2023–24,Oslo,Nydalen videregående skole,NOR1211,Norsk hovedmål (sf vg3),40,3.94,14.0,3.82,17.0,4.22,2023,0.1200000000000001,0.2799999999999998,Approximately same
+2023–24,Oslo,Nydalen videregående skole,NOR1212,Norsk sidemål (sf vg3),70,3.68,27.0,3.64,24.0,4.15,2023,0.040000000000000036,0.4700000000000002,Approximately same
+2023–24,Oslo,Nydalen videregående skole,ENG1002,Engelsk (vg1),67,4.02,21.0,3.6,24.0,4.44,2023,0.4199999999999995,0.4200000000000008,Lower at exam
+2023–24,Oslo,Nydalen videregående skole,MAT1011,Matematikk 1T (vg1 sf),78,3.35,24.0,2.67,13.0,3.55,2023,0.6800000000000002,0.19999999999999973,Lower at exam
+2023–24,Oslo,Nydalen videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),43,3.27,22.0,2.56,14.0,3.73,2023,0.71,0.45999999999999996,Lower at exam
+2023–24,Oslo,Nydalen videregående skole,MAT1015,Matematikk 2P (sf vg2),56,3.54,31.0,3.01,24.0,3.9,2023,0.5300000000000002,0.3599999999999999,Lower at exam
+2023–24,Oslo,Nydalen videregående skole,HIS1002,Historie (sf vg3),30,3.92,,,8.0,4.17,2023,,0.25,
+2023–24,Oslo,Nydalen videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),69,4.03,,,15.0,4.5,2023,,0.46999999999999975,
+2023–24,Oslo,Nydalen videregående skole,NAT1002,Naturfag (vg1),24,3.61,33.0,3.48,20.0,4.09,2023,0.1299999999999999,0.48,Approximately same
+2023–24,Oslo,Nydalen videregående skole,KRO1017,Kroppsøving (vg3),35,4.63,,,,,2023,,,
+2023–24,Oslo,Persbråten videregående skole,NOR1211,Norsk hovedmål (sf vg3),59,3.91,22.0,3.31,23.0,4.31,2023,0.6000000000000001,0.39999999999999947,Lower at exam
+2023–24,Oslo,Persbråten videregående skole,NOR1212,Norsk sidemål (sf vg3),48,3.68,13.0,3.6,16.0,4.14,2023,0.08000000000000007,0.4599999999999995,Approximately same
+2023–24,Oslo,Persbråten videregående skole,ENG1002,Engelsk (vg1),64,4.13,18.0,3.93,16.0,4.56,2023,0.19999999999999973,0.4299999999999997,Approximately same
+2023–24,Oslo,Persbråten videregående skole,MAT1011,Matematikk 1T (vg1 sf),43,3.46,18.0,2.9,21.0,3.42,2023,0.56,-0.040000000000000036,Lower at exam
+2023–24,Oslo,Persbråten videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),55,3.43,34.0,2.72,22.0,3.67,2023,0.71,0.23999999999999977,Lower at exam
+2023–24,Oslo,Persbråten videregående skole,MAT1015,Matematikk 2P (sf vg2),44,3.77,33.0,3.01,10.0,3.91,2023,0.7600000000000002,0.14000000000000012,Lower at exam
+2023–24,Oslo,Persbråten videregående skole,HIS1002,Historie (sf vg3),34,3.83,,,17.0,4.11,2023,,0.28000000000000025,
+2023–24,Oslo,Persbråten videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),33,4.07,,,15.0,4.43,2023,,0.35999999999999943,
+2023–24,Oslo,Persbråten videregående skole,NAT1002,Naturfag (vg1),23,3.7,12.0,3.64,18.0,4.02,2023,0.06000000000000005,0.3199999999999994,Approximately same
+2023–24,Oslo,Persbråten videregående skole,KRO1017,Kroppsøving (vg3),52,4.64,,,,,2023,,,
+2023–24,Oslo,Røa videregående skole,NOR1211,Norsk hovedmål (sf vg3),61,4.07,8.0,3.75,6.0,4.37,2023,0.3200000000000003,0.2999999999999998,Lower at exam
+2023–24,Oslo,Røa videregående skole,NOR1212,Norsk sidemål (sf vg3),27,3.96,19.0,3.48,23.0,4.27,2023,0.48,0.3099999999999996,Lower at exam
+2023–24,Oslo,Røa videregående skole,ENG1002,Engelsk (vg1),24,4.11,29.0,3.8,14.0,4.55,2023,0.3100000000000005,0.4399999999999995,Lower at exam
+2023–24,Oslo,Røa videregående skole,MAT1011,Matematikk 1T (vg1 sf),45,3.48,29.0,2.84,15.0,3.66,2023,0.6400000000000001,0.18000000000000016,Lower at exam
+2023–24,Oslo,Røa videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),25,3.57,18.0,2.79,11.0,3.56,2023,0.7799999999999998,-0.009999999999999787,Lower at exam
+2023–24,Oslo,Røa videregående skole,MAT1015,Matematikk 2P (sf vg2),35,3.61,24.0,3.07,10.0,3.6,2023,0.54,-0.009999999999999787,Lower at exam
+2023–24,Oslo,Røa videregående skole,HIS1002,Historie (sf vg3),64,3.99,,,7.0,4.32,2023,,0.33000000000000007,
+2023–24,Oslo,Røa videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),17,4.18,,,6.0,4.53,2023,,0.35000000000000053,
+2023–24,Oslo,Røa videregående skole,NAT1002,Naturfag (vg1),47,3.82,23.0,3.44,10.0,4.13,2023,0.3799999999999999,0.31000000000000005,Lower at exam
+2023–24,Oslo,Røa videregående skole,KRO1017,Kroppsøving (vg3),31,4.67,,,,,2023,,,
+2023–24,Oslo,Stovner videregående skole,NOR1211,Norsk hovedmål (sf vg3),27,3.86,33.0,3.59,21.0,4.18,2023,0.27,0.31999999999999984,Lower at exam
+2023–24,Oslo,Stovner videregående skole,NOR1212,Norsk sidemål (sf vg3),25,3.81,19.0,3.63,23.0,4.07,2023,0.18000000000000016,0.26000000000000023,Approximately same
+2023–24,Oslo,Stovner videregående skole,ENG1002,Engelsk (vg1),40,4.02,22.0,4.03,24.0,4.59,2023,-0.010000000000000675,0.5700000000000003,Approximately same
+2023–24,Oslo,Stovner videregående skole,MAT1011,Matematikk 1T (vg1 sf),79,3.28,22.0,2.68,20.0,3.69,2023,0.5999999999999996,0.41000000000000014,Lower at exam
+2023–24,Oslo,Stovner videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),72,3.38,26.0,2.66,13.0,3.74,2023,0.7199999999999998,0.3600000000000003,Lower at exam
+2023–24,Oslo,Stovner videregående skole,MAT1015,Matematikk 2P (sf vg2),37,3.63,22.0,3.23,23.0,3.75,2023,0.3999999999999999,0.1200000000000001,Lower at exam
+2023–24,Oslo,Stovner videregående skole,HIS1002,Historie (sf vg3),47,3.85,,,22.0,4.27,2023,,0.4199999999999995,
+2023–24,Oslo,Stovner videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),55,4.11,,,10.0,4.47,2023,,0.35999999999999943,
+2023–24,Oslo,Stovner videregående skole,NAT1002,Naturfag (vg1),60,3.76,10.0,3.39,8.0,4.26,2023,0.36999999999999966,0.5,Lower at exam
+2023–24,Oslo,Stovner videregående skole,KRO1017,Kroppsøving (vg3),29,4.67,,,,,2023,,,
+2023–24,Oslo,Ullern videregående skole,NOR1211,Norsk hovedmål (sf vg3),25,4.17,26.0,3.73,15.0,4.6,2023,0.43999999999999995,0.4299999999999997,Lower at exam
+2023–24,Oslo,Ullern videregående skole,NOR1212,Norsk sidemål (sf vg3),77,3.94,11.0,3.67,9.0,4.31,2023,0.27,0.36999999999999966,Lower at exam
+2023–24,Oslo,Ullern videregående skole,ENG1002,Engelsk (vg1),28,4.26,10.0,3.76,19.0,4.49,2023,0.5,0.23000000000000043,Lower at exam
+2023–24,Oslo,Ullern videregående skole,MAT1011,Matematikk 1T (vg1 sf),46,3.49,24.0,2.95,13.0,3.64,2023,0.54,0.1499999999999999,Lower at exam
+2023–24,Oslo,Ullern videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),73,3.65,23.0,2.66,18.0,3.62,2023,0.9899999999999998,-0.029999999999999805,Lower at exam
+2023–24,Oslo,Ullern videregående skole,MAT1015,Matematikk 2P (sf vg2),18,3.84,14.0,2.87,14.0,3.89,2023,0.9699999999999998,0.050000000000000266,Lower at exam
+2023–24,Oslo,Ullern videregående skole,HIS1002,Historie (sf vg3),69,4.17,,,13.0,4.16,2023,,-0.009999999999999787,
+2023–24,Oslo,Ullern videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),40,4.31,,,10.0,4.39,2023,,0.08000000000000007,
+2023–24,Oslo,Ullern videregående skole,NAT1002,Naturfag (vg1),54,3.87,15.0,3.42,14.0,4.3,2023,0.4500000000000002,0.4299999999999997,Lower at exam
+2023–24,Oslo,Ullern videregående skole,KRO1017,Kroppsøving (vg3),34,4.79,,,,,2023,,,
+2023–24,Oslo,Vahl videregående skole,NOR1211,Norsk hovedmål (sf vg3),34,4.13,19.0,3.65,10.0,4.25,2023,0.48,0.1200000000000001,Lower at exam
+2023–24,Oslo,Vahl videregående skole,NOR1212,Norsk sidemål (sf vg3),66,3.97,25.0,3.84,15.0,4.33,2023,0.13000000000000034,0.3599999999999999,Approximately same
+2023–24,Oslo,Vahl videregående skole,ENG1002,Engelsk (vg1),71,4.23,9.0,3.84,22.0,4.64,2023,0.39000000000000057,0.40999999999999925,Lower at exam
+2023–24,Oslo,Vahl videregående skole,MAT1011,Matematikk 1T (vg1 sf),15,3.57,12.0,2.84,18.0,3.48,2023,0.73,-0.08999999999999986,Lower at exam
+2023–24,Oslo,Vahl videregående skole,MAT1012,Matematikk 1P (vg1 sf/yf),17,3.72,24.0,2.8,11.0,3.93,2023,0.9200000000000004,0.20999999999999996,Lower at exam
+2023–24,Oslo,Vahl videregående skole,MAT1015,Matematikk 2P (sf vg2),67,3.86,19.0,3.03,11.0,3.9,2023,0.8300000000000001,0.040000000000000036,Lower at exam
+2023–24,Oslo,Vahl videregående skole,HIS1002,Historie (sf vg3),46,4.0,,,18.0,4.34,2023,,0.33999999999999986,
+2023–24,Oslo,Vahl videregående skole,SAF1001,Samfunnskunnskap (vg2/vg3),72,4.3,,,20.0,4.69,2023,,0.39000000000000057,
+2023–24,Oslo,Vahl videregående skole,NAT1002,Naturfag (vg1),33,3.79,31.0,3.44,6.0,4.25,2023,0.3500000000000001,0.45999999999999996,Lower at exam
+2023–24,Oslo,Vahl videregående skole,KRO1017,Kroppsøving (vg3),65,4.85,,,,,2023,,,

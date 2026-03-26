@@ -1,0 +1,649 @@
+Skoleår;Fylke;Skolenavn;Fagkode;Fagnavn;Vurderingsform;Antall_elever;Snittkarakter
+2018–19;Oslo;Blindern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;21;4.32
+2018–19;Oslo;Blindern videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;14;4.1
+2018–19;Oslo;Blindern videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;21;4.57
+2018–19;Oslo;Blindern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;16;3.62
+2018–19;Oslo;Blindern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;11;3.72
+2018–19;Oslo;Blindern videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;17;3.81
+2018–19;Oslo;Blindern videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;7;4.26
+2018–19;Oslo;Blindern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;20;4.43
+2018–19;Oslo;Blindern videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;6;4.13
+2018–19;Oslo;Elvebakken videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;8;4.41
+2018–19;Oslo;Elvebakken videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;19;4.09
+2018–19;Oslo;Elvebakken videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;20;4.75
+2018–19;Oslo;Elvebakken videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;18;3.74
+2018–19;Oslo;Elvebakken videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;14;3.63
+2018–19;Oslo;Elvebakken videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;17;3.68
+2018–19;Oslo;Elvebakken videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;16;4.22
+2018–19;Oslo;Elvebakken videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;19;4.52
+2018–19;Oslo;Elvebakken videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;11;4.16
+2018–19;Oslo;Fagerborg videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;23;4.48
+2018–19;Oslo;Fagerborg videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;7;4.27
+2018–19;Oslo;Fagerborg videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;17;4.42
+2018–19;Oslo;Fagerborg videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;15;3.75
+2018–19;Oslo;Fagerborg videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;16;3.68
+2018–19;Oslo;Fagerborg videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;11;3.93
+2018–19;Oslo;Fagerborg videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;13;4.21
+2018–19;Oslo;Fagerborg videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;12;4.62
+2018–19;Oslo;Fagerborg videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;18;4.09
+2018–19;Oslo;Hartvig Nissen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;24;4.41
+2018–19;Oslo;Hartvig Nissen videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;15;4.38
+2018–19;Oslo;Hartvig Nissen videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;15;4.46
+2018–19;Oslo;Hartvig Nissen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;23;3.56
+2018–19;Oslo;Hartvig Nissen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;20;3.68
+2018–19;Oslo;Hartvig Nissen videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;24;3.88
+2018–19;Oslo;Hartvig Nissen videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;10;4.41
+2018–19;Oslo;Hartvig Nissen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;14;4.32
+2018–19;Oslo;Hartvig Nissen videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;22;4.24
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;20;4.15
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;21;4.29
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);ENG1002;Engelsk (vg1);Muntlig eksamen;23;4.46
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;7;3.64
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;18;3.65
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;14;3.78
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);HIS1002;Historie (sf vg3);Muntlig eksamen;7;4.3
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;24;4.35
+2018–19;Oslo;Katedralskolen (Oslo katedralskole);NAT1002;Naturfag (vg1);Muntlig eksamen;8;4.03
+2018–19;Oslo;Lambertseter videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;5;4.4
+2018–19;Oslo;Lambertseter videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;22;4.09
+2018–19;Oslo;Lambertseter videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;24;4.64
+2018–19;Oslo;Lambertseter videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;23;3.59
+2018–19;Oslo;Lambertseter videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;9;3.83
+2018–19;Oslo;Lambertseter videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;16;3.93
+2018–19;Oslo;Lambertseter videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;10;4.41
+2018–19;Oslo;Lambertseter videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;9;4.57
+2018–19;Oslo;Lambertseter videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;22;4.13
+2018–19;Oslo;Nydalen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;20;4.19
+2018–19;Oslo;Nydalen videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;11;4.15
+2018–19;Oslo;Nydalen videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;13;4.64
+2018–19;Oslo;Nydalen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;12;3.81
+2018–19;Oslo;Nydalen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;19;3.64
+2018–19;Oslo;Nydalen videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;13;3.95
+2018–19;Oslo;Nydalen videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;16;4.3
+2018–19;Oslo;Nydalen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;15;4.66
+2018–19;Oslo;Nydalen videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;17;4.15
+2018–19;Oslo;Persbråten videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;5;4.24
+2018–19;Oslo;Persbråten videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;11;4.12
+2018–19;Oslo;Persbråten videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;16;4.64
+2018–19;Oslo;Persbråten videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;6;3.44
+2018–19;Oslo;Persbråten videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;22;3.64
+2018–19;Oslo;Persbråten videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;13;3.74
+2018–19;Oslo;Persbråten videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;21;4.26
+2018–19;Oslo;Persbråten videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;9;4.61
+2018–19;Oslo;Persbråten videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;19;4.2
+2018–19;Oslo;Røa videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;9;4.18
+2018–19;Oslo;Røa videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;9;4.06
+2018–19;Oslo;Røa videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;22;4.58
+2018–19;Oslo;Røa videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;18;3.68
+2018–19;Oslo;Røa videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;23;3.66
+2018–19;Oslo;Røa videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;9;3.95
+2018–19;Oslo;Røa videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;20;4.14
+2018–19;Oslo;Røa videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;11;4.43
+2018–19;Oslo;Røa videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;16;4.02
+2018–19;Oslo;Stovner videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;16;4.38
+2018–19;Oslo;Stovner videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;10;4.05
+2018–19;Oslo;Stovner videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;9;4.54
+2018–19;Oslo;Stovner videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;22;3.82
+2018–19;Oslo;Stovner videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;11;3.79
+2018–19;Oslo;Stovner videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;6;3.86
+2018–19;Oslo;Stovner videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;8;4.22
+2018–19;Oslo;Stovner videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;20;4.58
+2018–19;Oslo;Stovner videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;21;4.19
+2018–19;Oslo;Ullern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;12;4.37
+2018–19;Oslo;Ullern videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;12;4.2
+2018–19;Oslo;Ullern videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;24;4.65
+2018–19;Oslo;Ullern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;19;3.72
+2018–19;Oslo;Ullern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;20;3.72
+2018–19;Oslo;Ullern videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;8;4.06
+2018–19;Oslo;Ullern videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;19;4.43
+2018–19;Oslo;Ullern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;8;4.41
+2018–19;Oslo;Ullern videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;23;4.23
+2018–19;Oslo;Vahl videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;18;4.4
+2018–19;Oslo;Vahl videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;24;4.06
+2018–19;Oslo;Vahl videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;5;4.45
+2018–19;Oslo;Vahl videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;18;3.64
+2018–19;Oslo;Vahl videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;11;3.73
+2018–19;Oslo;Vahl videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;23;3.88
+2018–19;Oslo;Vahl videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;19;4.33
+2018–19;Oslo;Vahl videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;24;4.46
+2018–19;Oslo;Vahl videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;11;4.14
+2019–20;Oslo;Blindern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Blindern videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Blindern videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Blindern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2019–20;Oslo;Blindern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2019–20;Oslo;Blindern videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2019–20;Oslo;Blindern videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Blindern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2019–20;Oslo;Blindern videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Elvebakken videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Elvebakken videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Elvebakken videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Elvebakken videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2019–20;Oslo;Elvebakken videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2019–20;Oslo;Elvebakken videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2019–20;Oslo;Elvebakken videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Elvebakken videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2019–20;Oslo;Elvebakken videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Fagerborg videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Fagerborg videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Fagerborg videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Fagerborg videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2019–20;Oslo;Fagerborg videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2019–20;Oslo;Fagerborg videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2019–20;Oslo;Fagerborg videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Fagerborg videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2019–20;Oslo;Fagerborg videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Hartvig Nissen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Hartvig Nissen videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Hartvig Nissen videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Hartvig Nissen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2019–20;Oslo;Hartvig Nissen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2019–20;Oslo;Hartvig Nissen videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2019–20;Oslo;Hartvig Nissen videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Hartvig Nissen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2019–20;Oslo;Hartvig Nissen videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2019–20;Oslo;Katedralskolen (Oslo katedralskole);NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Lambertseter videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Lambertseter videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Lambertseter videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Lambertseter videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2019–20;Oslo;Lambertseter videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2019–20;Oslo;Lambertseter videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2019–20;Oslo;Lambertseter videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Lambertseter videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2019–20;Oslo;Lambertseter videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Nydalen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Nydalen videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Nydalen videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Nydalen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2019–20;Oslo;Nydalen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2019–20;Oslo;Nydalen videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2019–20;Oslo;Nydalen videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Nydalen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2019–20;Oslo;Nydalen videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Persbråten videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Persbråten videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Persbråten videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Persbråten videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2019–20;Oslo;Persbråten videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2019–20;Oslo;Persbråten videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2019–20;Oslo;Persbråten videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Persbråten videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2019–20;Oslo;Persbråten videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Røa videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Røa videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Røa videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Røa videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2019–20;Oslo;Røa videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2019–20;Oslo;Røa videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2019–20;Oslo;Røa videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Røa videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2019–20;Oslo;Røa videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Stovner videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Stovner videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Stovner videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Stovner videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2019–20;Oslo;Stovner videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2019–20;Oslo;Stovner videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2019–20;Oslo;Stovner videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Stovner videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2019–20;Oslo;Stovner videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Ullern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Ullern videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Ullern videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Ullern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2019–20;Oslo;Ullern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2019–20;Oslo;Ullern videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2019–20;Oslo;Ullern videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Ullern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2019–20;Oslo;Ullern videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Vahl videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Vahl videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Vahl videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2019–20;Oslo;Vahl videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2019–20;Oslo;Vahl videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2019–20;Oslo;Vahl videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2019–20;Oslo;Vahl videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2019–20;Oslo;Vahl videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2019–20;Oslo;Vahl videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Blindern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Blindern videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Blindern videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Blindern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2020–21;Oslo;Blindern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2020–21;Oslo;Blindern videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2020–21;Oslo;Blindern videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Blindern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2020–21;Oslo;Blindern videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Elvebakken videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Elvebakken videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Elvebakken videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Elvebakken videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2020–21;Oslo;Elvebakken videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2020–21;Oslo;Elvebakken videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2020–21;Oslo;Elvebakken videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Elvebakken videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2020–21;Oslo;Elvebakken videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Fagerborg videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Fagerborg videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Fagerborg videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Fagerborg videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2020–21;Oslo;Fagerborg videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2020–21;Oslo;Fagerborg videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2020–21;Oslo;Fagerborg videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Fagerborg videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2020–21;Oslo;Fagerborg videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Hartvig Nissen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Hartvig Nissen videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Hartvig Nissen videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Hartvig Nissen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2020–21;Oslo;Hartvig Nissen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2020–21;Oslo;Hartvig Nissen videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2020–21;Oslo;Hartvig Nissen videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Hartvig Nissen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2020–21;Oslo;Hartvig Nissen videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2020–21;Oslo;Katedralskolen (Oslo katedralskole);NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Lambertseter videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Lambertseter videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Lambertseter videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Lambertseter videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2020–21;Oslo;Lambertseter videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2020–21;Oslo;Lambertseter videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2020–21;Oslo;Lambertseter videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Lambertseter videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2020–21;Oslo;Lambertseter videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Nydalen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Nydalen videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Nydalen videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Nydalen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2020–21;Oslo;Nydalen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2020–21;Oslo;Nydalen videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2020–21;Oslo;Nydalen videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Nydalen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2020–21;Oslo;Nydalen videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Persbråten videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Persbråten videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Persbråten videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Persbråten videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2020–21;Oslo;Persbråten videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2020–21;Oslo;Persbråten videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2020–21;Oslo;Persbråten videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Persbråten videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2020–21;Oslo;Persbråten videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Røa videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Røa videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Røa videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Røa videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2020–21;Oslo;Røa videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2020–21;Oslo;Røa videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2020–21;Oslo;Røa videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Røa videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2020–21;Oslo;Røa videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Stovner videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Stovner videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Stovner videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Stovner videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2020–21;Oslo;Stovner videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2020–21;Oslo;Stovner videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2020–21;Oslo;Stovner videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Stovner videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2020–21;Oslo;Stovner videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Ullern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Ullern videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Ullern videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Ullern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2020–21;Oslo;Ullern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2020–21;Oslo;Ullern videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2020–21;Oslo;Ullern videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Ullern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2020–21;Oslo;Ullern videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Vahl videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Vahl videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Vahl videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2020–21;Oslo;Vahl videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2020–21;Oslo;Vahl videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2020–21;Oslo;Vahl videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2020–21;Oslo;Vahl videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2020–21;Oslo;Vahl videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2020–21;Oslo;Vahl videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Blindern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Blindern videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Blindern videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Blindern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2021–22;Oslo;Blindern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2021–22;Oslo;Blindern videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2021–22;Oslo;Blindern videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Blindern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2021–22;Oslo;Blindern videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Elvebakken videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Elvebakken videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Elvebakken videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Elvebakken videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2021–22;Oslo;Elvebakken videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2021–22;Oslo;Elvebakken videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2021–22;Oslo;Elvebakken videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Elvebakken videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2021–22;Oslo;Elvebakken videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Fagerborg videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Fagerborg videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Fagerborg videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Fagerborg videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2021–22;Oslo;Fagerborg videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2021–22;Oslo;Fagerborg videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2021–22;Oslo;Fagerborg videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Fagerborg videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2021–22;Oslo;Fagerborg videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Hartvig Nissen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Hartvig Nissen videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Hartvig Nissen videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Hartvig Nissen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2021–22;Oslo;Hartvig Nissen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2021–22;Oslo;Hartvig Nissen videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2021–22;Oslo;Hartvig Nissen videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Hartvig Nissen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2021–22;Oslo;Hartvig Nissen videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2021–22;Oslo;Katedralskolen (Oslo katedralskole);NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Lambertseter videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Lambertseter videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Lambertseter videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Lambertseter videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2021–22;Oslo;Lambertseter videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2021–22;Oslo;Lambertseter videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2021–22;Oslo;Lambertseter videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Lambertseter videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2021–22;Oslo;Lambertseter videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Nydalen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Nydalen videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Nydalen videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Nydalen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2021–22;Oslo;Nydalen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2021–22;Oslo;Nydalen videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2021–22;Oslo;Nydalen videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Nydalen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2021–22;Oslo;Nydalen videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Persbråten videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Persbråten videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Persbråten videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Persbråten videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2021–22;Oslo;Persbråten videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2021–22;Oslo;Persbråten videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2021–22;Oslo;Persbråten videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Persbråten videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2021–22;Oslo;Persbråten videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Røa videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Røa videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Røa videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Røa videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2021–22;Oslo;Røa videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2021–22;Oslo;Røa videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2021–22;Oslo;Røa videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Røa videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2021–22;Oslo;Røa videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Stovner videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Stovner videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Stovner videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Stovner videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2021–22;Oslo;Stovner videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2021–22;Oslo;Stovner videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2021–22;Oslo;Stovner videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Stovner videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2021–22;Oslo;Stovner videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Ullern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Ullern videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Ullern videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Ullern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2021–22;Oslo;Ullern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2021–22;Oslo;Ullern videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2021–22;Oslo;Ullern videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Ullern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2021–22;Oslo;Ullern videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Vahl videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Vahl videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Vahl videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;0;
+2021–22;Oslo;Vahl videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;0;
+2021–22;Oslo;Vahl videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;0;
+2021–22;Oslo;Vahl videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;0;
+2021–22;Oslo;Vahl videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;0;
+2021–22;Oslo;Vahl videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;0;
+2021–22;Oslo;Vahl videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;0;
+2022–23;Oslo;Blindern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;23;4.34
+2022–23;Oslo;Blindern videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;23;3.92
+2022–23;Oslo;Blindern videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;19;4.43
+2022–23;Oslo;Blindern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;14;3.58
+2022–23;Oslo;Blindern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;17;3.76
+2022–23;Oslo;Blindern videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;17;3.88
+2022–23;Oslo;Blindern videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;12;4.18
+2022–23;Oslo;Blindern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;13;4.43
+2022–23;Oslo;Blindern videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;11;3.97
+2022–23;Oslo;Elvebakken videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;6;4.44
+2022–23;Oslo;Elvebakken videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;15;4.41
+2022–23;Oslo;Elvebakken videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;12;4.61
+2022–23;Oslo;Elvebakken videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;23;3.72
+2022–23;Oslo;Elvebakken videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;24;3.66
+2022–23;Oslo;Elvebakken videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;18;3.79
+2022–23;Oslo;Elvebakken videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;21;4.22
+2022–23;Oslo;Elvebakken videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;10;4.67
+2022–23;Oslo;Elvebakken videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;16;4.14
+2022–23;Oslo;Fagerborg videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;8;4.49
+2022–23;Oslo;Fagerborg videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;7;4.11
+2022–23;Oslo;Fagerborg videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;8;4.55
+2022–23;Oslo;Fagerborg videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;5;3.65
+2022–23;Oslo;Fagerborg videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;13;3.89
+2022–23;Oslo;Fagerborg videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;16;3.85
+2022–23;Oslo;Fagerborg videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;13;4.24
+2022–23;Oslo;Fagerborg videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;24;4.53
+2022–23;Oslo;Fagerborg videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;19;4.28
+2022–23;Oslo;Hartvig Nissen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;24;4.53
+2022–23;Oslo;Hartvig Nissen videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;7;4.32
+2022–23;Oslo;Hartvig Nissen videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;12;4.41
+2022–23;Oslo;Hartvig Nissen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;14;3.73
+2022–23;Oslo;Hartvig Nissen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;22;3.76
+2022–23;Oslo;Hartvig Nissen videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;9;3.82
+2022–23;Oslo;Hartvig Nissen videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;7;4.38
+2022–23;Oslo;Hartvig Nissen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;13;4.49
+2022–23;Oslo;Hartvig Nissen videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;20;4.28
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;6;4.42
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;22;4.19
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);ENG1002;Engelsk (vg1);Muntlig eksamen;18;4.63
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;8;3.61
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;20;3.32
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;13;3.89
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);HIS1002;Historie (sf vg3);Muntlig eksamen;17;4.3
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;11;4.54
+2022–23;Oslo;Katedralskolen (Oslo katedralskole);NAT1002;Naturfag (vg1);Muntlig eksamen;16;4.22
+2022–23;Oslo;Lambertseter videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;6;4.45
+2022–23;Oslo;Lambertseter videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;14;4.18
+2022–23;Oslo;Lambertseter videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;21;4.49
+2022–23;Oslo;Lambertseter videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;12;3.69
+2022–23;Oslo;Lambertseter videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;6;3.82
+2022–23;Oslo;Lambertseter videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;10;3.99
+2022–23;Oslo;Lambertseter videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;23;4.09
+2022–23;Oslo;Lambertseter videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;19;4.46
+2022–23;Oslo;Lambertseter videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;24;4.26
+2022–23;Oslo;Nydalen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;16;4.48
+2022–23;Oslo;Nydalen videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;19;4.3
+2022–23;Oslo;Nydalen videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;16;4.77
+2022–23;Oslo;Nydalen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;5;3.81
+2022–23;Oslo;Nydalen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;11;3.69
+2022–23;Oslo;Nydalen videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;13;3.93
+2022–23;Oslo;Nydalen videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;19;4.53
+2022–23;Oslo;Nydalen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;17;4.52
+2022–23;Oslo;Nydalen videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;13;4.11
+2022–23;Oslo;Persbråten videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;17;4.29
+2022–23;Oslo;Persbråten videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;12;4.2
+2022–23;Oslo;Persbråten videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;10;4.48
+2022–23;Oslo;Persbråten videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;20;3.44
+2022–23;Oslo;Persbråten videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;15;3.85
+2022–23;Oslo;Persbråten videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;6;3.71
+2022–23;Oslo;Persbråten videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;24;4.22
+2022–23;Oslo;Persbråten videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;12;4.61
+2022–23;Oslo;Persbråten videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;20;3.96
+2022–23;Oslo;Røa videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;18;4.23
+2022–23;Oslo;Røa videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;18;4.14
+2022–23;Oslo;Røa videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;13;4.51
+2022–23;Oslo;Røa videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;6;3.79
+2022–23;Oslo;Røa videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;15;3.53
+2022–23;Oslo;Røa videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;18;3.8
+2022–23;Oslo;Røa videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;6;4.36
+2022–23;Oslo;Røa videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;22;4.53
+2022–23;Oslo;Røa videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;7;4.19
+2022–23;Oslo;Stovner videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;18;4.31
+2022–23;Oslo;Stovner videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;21;4.25
+2022–23;Oslo;Stovner videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;17;4.57
+2022–23;Oslo;Stovner videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;12;3.59
+2022–23;Oslo;Stovner videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;19;3.72
+2022–23;Oslo;Stovner videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;8;3.78
+2022–23;Oslo;Stovner videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;5;4.2
+2022–23;Oslo;Stovner videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;20;4.64
+2022–23;Oslo;Stovner videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;14;4.12
+2022–23;Oslo;Ullern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;8;4.57
+2022–23;Oslo;Ullern videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;12;4.14
+2022–23;Oslo;Ullern videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;5;4.68
+2022–23;Oslo;Ullern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;23;3.74
+2022–23;Oslo;Ullern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;19;3.74
+2022–23;Oslo;Ullern videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;9;4.01
+2022–23;Oslo;Ullern videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;6;4.32
+2022–23;Oslo;Ullern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;5;4.58
+2022–23;Oslo;Ullern videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;24;4.11
+2022–23;Oslo;Vahl videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;23;4.42
+2022–23;Oslo;Vahl videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;14;4.2
+2022–23;Oslo;Vahl videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;19;4.47
+2022–23;Oslo;Vahl videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;5;3.77
+2022–23;Oslo;Vahl videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;16;3.6
+2022–23;Oslo;Vahl videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;8;3.68
+2022–23;Oslo;Vahl videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;7;4.2
+2022–23;Oslo;Vahl videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;12;4.62
+2022–23;Oslo;Vahl videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;23;4.06
+2023–24;Oslo;Blindern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;19;4.32
+2023–24;Oslo;Blindern videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;16;4.03
+2023–24;Oslo;Blindern videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;11;4.6
+2023–24;Oslo;Blindern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;11;3.64
+2023–24;Oslo;Blindern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;6;3.76
+2023–24;Oslo;Blindern videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;15;3.79
+2023–24;Oslo;Blindern videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;9;4.21
+2023–24;Oslo;Blindern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;19;4.46
+2023–24;Oslo;Blindern videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;8;4.11
+2023–24;Oslo;Elvebakken videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;5;4.34
+2023–24;Oslo;Elvebakken videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;23;4.31
+2023–24;Oslo;Elvebakken videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;6;4.62
+2023–24;Oslo;Elvebakken videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;5;3.81
+2023–24;Oslo;Elvebakken videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;15;3.82
+2023–24;Oslo;Elvebakken videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;12;3.82
+2023–24;Oslo;Elvebakken videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;17;4.13
+2023–24;Oslo;Elvebakken videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;22;4.59
+2023–24;Oslo;Elvebakken videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;13;4.23
+2023–24;Oslo;Fagerborg videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;16;4.31
+2023–24;Oslo;Fagerborg videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;13;4.18
+2023–24;Oslo;Fagerborg videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;16;4.39
+2023–24;Oslo;Fagerborg videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;5;3.76
+2023–24;Oslo;Fagerborg videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;10;3.64
+2023–24;Oslo;Fagerborg videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;17;3.64
+2023–24;Oslo;Fagerborg videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;21;4.28
+2023–24;Oslo;Fagerborg videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;23;4.43
+2023–24;Oslo;Fagerborg videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;9;4.21
+2023–24;Oslo;Hartvig Nissen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;18;4.3
+2023–24;Oslo;Hartvig Nissen videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;5;4.22
+2023–24;Oslo;Hartvig Nissen videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;18;4.51
+2023–24;Oslo;Hartvig Nissen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;15;3.46
+2023–24;Oslo;Hartvig Nissen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;24;3.52
+2023–24;Oslo;Hartvig Nissen videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;15;3.82
+2023–24;Oslo;Hartvig Nissen videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;24;4.06
+2023–24;Oslo;Hartvig Nissen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;14;4.73
+2023–24;Oslo;Hartvig Nissen videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;10;4.08
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;23;4.35
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;19;4.17
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);ENG1002;Engelsk (vg1);Muntlig eksamen;13;4.77
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;14;3.58
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;6;3.74
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;16;3.87
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);HIS1002;Historie (sf vg3);Muntlig eksamen;24;4.2
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;8;4.55
+2023–24;Oslo;Katedralskolen (Oslo katedralskole);NAT1002;Naturfag (vg1);Muntlig eksamen;24;4.25
+2023–24;Oslo;Lambertseter videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;7;4.42
+2023–24;Oslo;Lambertseter videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;17;4.19
+2023–24;Oslo;Lambertseter videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;18;4.64
+2023–24;Oslo;Lambertseter videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;6;3.7
+2023–24;Oslo;Lambertseter videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;17;3.6
+2023–24;Oslo;Lambertseter videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;5;3.8
+2023–24;Oslo;Lambertseter videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;9;4.2
+2023–24;Oslo;Lambertseter videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;14;4.47
+2023–24;Oslo;Lambertseter videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;16;4.18
+2023–24;Oslo;Nydalen videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;15;4.19
+2023–24;Oslo;Nydalen videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;21;4.16
+2023–24;Oslo;Nydalen videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;5;4.47
+2023–24;Oslo;Nydalen videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;6;3.64
+2023–24;Oslo;Nydalen videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;5;3.6
+2023–24;Oslo;Nydalen videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;24;3.8
+2023–24;Oslo;Nydalen videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;10;4.36
+2023–24;Oslo;Nydalen videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;17;4.4
+2023–24;Oslo;Nydalen videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;9;4.23
+2023–24;Oslo;Persbråten videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;5;4.33
+2023–24;Oslo;Persbråten videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;18;4.33
+2023–24;Oslo;Persbråten videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;22;4.66
+2023–24;Oslo;Persbråten videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;19;3.63
+2023–24;Oslo;Persbråten videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;16;3.8
+2023–24;Oslo;Persbråten videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;5;3.84
+2023–24;Oslo;Persbråten videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;7;4.2
+2023–24;Oslo;Persbråten videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;21;4.49
+2023–24;Oslo;Persbråten videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;10;4.04
+2023–24;Oslo;Røa videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;10;4.25
+2023–24;Oslo;Røa videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;14;4.16
+2023–24;Oslo;Røa videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;10;4.49
+2023–24;Oslo;Røa videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;23;3.73
+2023–24;Oslo;Røa videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;19;3.74
+2023–24;Oslo;Røa videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;16;3.81
+2023–24;Oslo;Røa videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;8;4.3
+2023–24;Oslo;Røa videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;22;4.56
+2023–24;Oslo;Røa videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;13;4.04
+2023–24;Oslo;Stovner videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;16;4.29
+2023–24;Oslo;Stovner videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;10;4.35
+2023–24;Oslo;Stovner videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;6;4.39
+2023–24;Oslo;Stovner videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;20;3.66
+2023–24;Oslo;Stovner videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;24;3.58
+2023–24;Oslo;Stovner videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;13;4.06
+2023–24;Oslo;Stovner videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;11;4.24
+2023–24;Oslo;Stovner videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;23;4.55
+2023–24;Oslo;Stovner videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;18;4.08
+2023–24;Oslo;Ullern videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;9;4.39
+2023–24;Oslo;Ullern videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;5;4.38
+2023–24;Oslo;Ullern videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;14;4.56
+2023–24;Oslo;Ullern videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;14;3.8
+2023–24;Oslo;Ullern videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;14;3.64
+2023–24;Oslo;Ullern videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;18;3.84
+2023–24;Oslo;Ullern videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;20;4.18
+2023–24;Oslo;Ullern videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;20;4.58
+2023–24;Oslo;Ullern videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;21;4.18
+2023–24;Oslo;Vahl videregående skole;NOR1211;Norsk hovedmål (sf vg3);Muntlig eksamen;19;4.28
+2023–24;Oslo;Vahl videregående skole;NOR1212;Norsk sidemål (sf vg3);Muntlig eksamen;11;4.32
+2023–24;Oslo;Vahl videregående skole;ENG1002;Engelsk (vg1);Muntlig eksamen;8;4.45
+2023–24;Oslo;Vahl videregående skole;MAT1011;Matematikk 1T (vg1 sf);Muntlig eksamen;21;3.74
+2023–24;Oslo;Vahl videregående skole;MAT1012;Matematikk 1P (vg1 sf/yf);Muntlig eksamen;24;3.84
+2023–24;Oslo;Vahl videregående skole;MAT1015;Matematikk 2P (sf vg2);Muntlig eksamen;20;3.79
+2023–24;Oslo;Vahl videregående skole;HIS1002;Historie (sf vg3);Muntlig eksamen;14;4.32
+2023–24;Oslo;Vahl videregående skole;SAF1001;Samfunnskunnskap (vg2/vg3);Muntlig eksamen;15;4.6
+2023–24;Oslo;Vahl videregående skole;NAT1002;Naturfag (vg1);Muntlig eksamen;6;3.96
